@@ -2778,6 +2778,25 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Component demos and micro-interactions",
     links: [
       {
+        title: "dqnamo Lab",
+        href: "https://www.dqnamo.com/lab",
+        dateAdded: "2026-11-29",
+        kind: "demo",
+        stack: ["react", "typescript", "motion", "tailwind"],
+        useFor: [
+          "tactile physical button",
+          "hold to confirm with undo",
+          "scramble text reveal",
+          "receipt printer checkout animation",
+          "detent volume knob",
+          "magnetic file drop zone",
+          "playing card fan hand",
+          "react component experiments source",
+        ],
+        description:
+          "dqnamo Lab is a set of 16 component experiments by JP (dqnamo), a London design engineer, each on its own page with a live demo and copyable TypeScript source. Pieces include Tactile Button, Scramble Text, a Receipt Printer checkout state, a Cassette Audio Player, Hold to Confirm with a timed undo, Magnetic Drop Zone, Playing Cards, a perforated Ticket, Stamp, Animated Signature and Iridescent Foil. The Detent Knob is a hi-fi volume knob that holds each notch before clicking into the next, turns by drag, scroll or arrow keys, and uses Motion springs and NumberFlow for its readout. Study it for physical-object UI details and adapt the React source.",
+      },
+      {
         title: "Refracted Text (React Drops)",
         href: "https://reactdrops.dev/components/text-effect/refracted-text",
         dateAdded: "2026-11-01",
