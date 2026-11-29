@@ -172,7 +172,29 @@ for its uses, facets supported. All three must pass. A fail is not a revert:
 fix the entry (description, facets, or group), re-import, and run the Noul
 again until it passes. Report the scores.
 
-Commit or push only when the user requests it. Stage only this task's edits.
+## Commit and push
+
+This command is standing permission to commit and push to `main`. After every
+link has passed the Noul and the hosted write is verified, publish the catalog
+edit without asking:
+
+```sh
+git branch --show-current          # must print main
+git pull --rebase --autostash origin main
+git add src/lib/inspiration.ts
+git diff --cached --stat           # only this task's entries
+git commit -m "Add <names> to inspiration catalog"
+git push origin main
+```
+
+Stage only `src/lib/inspiration.ts`, and only when its diff holds this task's
+entries alone. If it also holds another agent's unfinished edits, or the branch
+is not `main`, do not commit; report the push as blocked. Skip the commit for a
+local-only run or a link whose Noul or hosted write failed. If the rebase hits a
+conflict or the push is rejected, stop and report it; never force-push. Confirm
+with `git status -sb` that `main` matches `origin/main`.
+
 Report one line per link with its name, group, resource ID, destination,
-database write result, retrieval results, Noul scores, and extraction state. Call out any
-pending hosted write or failed retrieval instead of saying it is done.
+database write result, retrieval results, Noul scores, extraction state, and
+the pushed commit SHA. Call out any pending hosted write, failed retrieval or
+blocked push instead of saying it is done.
