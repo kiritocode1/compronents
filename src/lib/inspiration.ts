@@ -9019,6 +9019,25 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "WebGL, shaders and creative coding",
     links: [
       {
+        title: "GLSL Studies",
+        href: "https://github.com/gokayfem/glsl-studies",
+        dateAdded: "2026-11-29",
+        kind: "library",
+        stack: ["glsl", "webgl"],
+        useFor: [
+          "procedural glsl material shaders",
+          "raymarched sdf surface studies",
+          "procedural terrain fragment shaders",
+          "fur and fibre shading",
+          "volumetric cloud and smoke shaders",
+          "procedural leaf and plant shaders",
+          "webgl2 fragment shader references",
+          "glsl shader optimization notes",
+        ],
+        description:
+          "GLSL Studies by gokayfem is a collection of 307 procedural graphics studies written for GLSL ES 3.00 and WebGL2, each with a preview render in the README gallery. Collections include sculpted surfaces, materials, fur, fibres, leaves, terrain, volumes, textiles, liquids, ice, minerals, print and optical components. Most studies are standalone fragment shaders that render a full frame from a full-screen triangle and a uResolution uniform, with optional uTime and study-specific controls; the sculpt and material collections are function modules assembled with shared common layers. The repo also records measured optimization rules in prompt.md and per-function credits in credit.md, and it has no license file of its own.",
+      },
+      {
         title: "Pixel Plays",
         href: "https://github.com/amirmushichge/pixel-plays",
         dateAdded: "2026-10-31",
@@ -10581,6 +10600,24 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Machine learning and deep learning",
     links: [
+      {
+        title: "LLM Math",
+        href: "https://avidlive.ai/llm-math",
+        dateAdded: "2026-11-29",
+        kind: "essay",
+        stack: ["python", "numpy"],
+        useFor: [
+          "math behind large language models",
+          "transformer attention formulas",
+          "llm training loss and optimizer math",
+          "scaling laws and training compute",
+          "kv cache and inference cost math",
+          "lora rlhf and dpo formulas",
+          "numpy implementations of llm formulas",
+        ],
+        description:
+          "LLM Math is a free one-page guide on avidlive.ai to 73 formulas behind large language models, arranged in 20 sections in the order a model uses them, from byte-pair encoding to speculative decoding. Each formula has a plain explanation, where an LLM uses it, a runnable Python and NumPy snippet and the paper it came from, with 44 papers cited in total and worked examples for many formulas. Sections cover tokenization, embeddings, positional encodings including RoPE, attention, normalization, loss and perplexity, backpropagation, AdamW, learning-rate schedules, scaling laws, the KV cache, sampling, quantization, LoRA, RLHF with PPO, DPO, mixture of experts and speculative decoding. The page ends with six free courses for going deeper and a short FAQ, and its footer credits Serein for the site.",
+      },
       {
         title: "Depth Pro 2",
         href: "https://huggingface.co/apple/DepthPro2",
