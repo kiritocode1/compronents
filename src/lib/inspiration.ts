@@ -7622,6 +7622,23 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Type foundries and directories",
     links: [
       {
+        title: "Power Type",
+        href: "https://power-type.com/",
+        dateAdded: "2026-11-29",
+        kind: "asset",
+        useFor: [
+          "type foundry",
+          "license a typeface",
+          "variable fonts",
+          "condensed display typeface",
+          "grotesk typeface",
+          "font with a width axis",
+          "free trial fonts",
+        ],
+        description:
+          "Type foundry established in December 2021, with offices listed in Makassar, Indonesia and Delaware, United States, and type design credited to Teguh Arief. The catalog has eight families: Power Grotesk, Power Display, Neue Power, Yapari, OffBit, Base Neue, 36Dope and Artific, most of them variable fonts, such as Base Neue with 9 weights and 6 widths, Yapari with 9 weights and 4 widths, and OffBit with 17 variations and 2 weights across 34 fonts. Trial fonts are free for personal use, portfolios and client pitches, and paid licenses run from Standard to Super and Custom, capped by workstations, web pageviews, social media followers and app users. A Font In Use section shows the faces in real work, including Rabbit R1 branding.",
+      },
+      {
         title: "Fonts In Use",
         href: "https://fontsinuse.com/",
         dateAdded: "2026-08-18",
@@ -13145,6 +13162,22 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Distributed systems and computer science",
     links: [
+      {
+        title: "Cryptography Incident Review Group",
+        href: "https://cirg.org/",
+        dateAdded: "2026-11-29",
+        style: ["minimal", "terminal"],
+        useFor: [
+          "cryptography incident response",
+          "disclosing a cryptographic break",
+          "cryptanalysis review",
+          "cryptographic resilience planning",
+          "communicating a cryptographic break to those affected",
+          "minimal monospace page",
+        ],
+        description:
+          "Site of the Cryptography Incident Review Group (CIRG), a group of cryptographers who review cryptanalytic advances and advise on how to disclose a break, communicate with those affected, and plan for cryptographic resilience. Its 21 members serve in a personal capacity and include Dan Boneh (Stanford), Matthew Green (Johns Hopkins), Nadia Heninger (UC San Diego and Inria Saclay), Chris Peikert (University of Michigan) and Vinod Vaikuntanathan (Massachusetts Institute of Technology). The Statements section lists only a forthcoming statement so far. The page is one dark grey column set in Latin Modern Mono, with a two-column member table and underlined links.",
+      },
       {
         title: "Algorithmica: RAM & CPU Caches",
         href: "https://en.algorithmica.org/hpc/cpu-cache/",
