@@ -2778,6 +2778,38 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Component demos and micro-interactions",
     links: [
       {
+        title: "HeyPCB Explore",
+        href: "https://heypcb.ai/explore",
+        dateAdded: "2026-11-30",
+        kind: "demo",
+        useFor: [
+          "dot matrix cluster map",
+          "category map sized by count",
+          "halftone bubble visualization",
+          "dark data visualization page",
+          "browse a large catalog by category cluster",
+        ],
+        description:
+          "HeyPCB Explore shows Circuit World, the 40,158 public boards on HeyPCB, as a dark map of dotted clusters, one per category such as Keyboards, Robotics, IoT, RF and Everything else. Each cluster is drawn as a dot matrix on a 2D canvas and sized by its board count, with HTML labels carrying the name and count, and smaller satellite clusters for chips like ESP32, STM32, RP2040 and FPGA. A second tab switches to CAD World, and the side card links to notes people left on boards. Logged-out visitors see the map behind a sign-up prompt. HeyPCB itself is an AI PCB designer that outputs KiCad files.",
+      },
+      {
+        title: "Highlight input",
+        href: "https://highlight-input.vercel.app/",
+        dateAdded: "2026-11-30",
+        kind: "demo",
+        stack: ["react", "nextjs"],
+        useFor: [
+          "highlight entities while typing",
+          "chat input with inline company chips",
+          "css custom highlight api",
+          "animated underline under matched words",
+          "contenteditable token input",
+          "slash command composer",
+        ],
+        description:
+          "Highlight input is a chat composer demo that marks company names and finance topics as you type, then answers with news cards pulled live from Exa. Topic words such as pricing, margins and EPS are found with a regex over the editor's text nodes, turned into DOM Ranges and painted with the CSS Custom Highlight API, while an overlay reads each Range's getClientRects() to place a 2px underline that grows in with scaleX. Unknown company names get a pale 'checking' highlight during a lookup, then become non-editable chips with a favicon logo and a background-size sweep once you type a space or punctuation after them. It also has a slash-command menu with /compare, /summarize, /consensus and /mentions.",
+      },
+      {
         title: "dqnamo Lab",
         href: "https://www.dqnamo.com/lab",
         dateAdded: "2026-11-29",
