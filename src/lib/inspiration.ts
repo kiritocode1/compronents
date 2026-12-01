@@ -18168,6 +18168,25 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Agent skills directories",
     links: [
       {
+        title: "OpenAEO",
+        href: "https://github.com/wespreadjam/openaeo",
+        dateAdded: "2026-12-02",
+        kind: "skill",
+        stack: ["claude-code", "python"],
+        useFor: [
+          "answer engine optimization audit",
+          "ai search visibility audit",
+          "check if chatgpt recommends my product",
+          "ai share of voice against competitors",
+          "fix wrong facts ai says about a product",
+          "robots.txt check for ai crawlers",
+          "comparison and alternatives pages for ai search",
+          "aeo playbooks and case studies",
+        ],
+        description:
+          "OpenAEO is an MIT-licensed agent skill and knowledge base from Jam (spreadjam.com) for a one-time audit of how ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI Mode answer the questions a product's buyers ask. The skill builds 20 to 30 unbranded buyer questions, asks Claude automatically and writes a paste pack for the other engines, then scores mentions, citations and recommendations against competitors, checks what AI says about prices and features against the live site, and audits robots.txt for AI crawlers, schema, canonicals, llms.txt and pages that need JavaScript. It ends with a ranked fix list in aeo/report.md and can draft buyer-question pages, comparison and alternatives pages, correction emails and docs updates. Install it as a Claude Code plugin with /plugin marketplace add wespreadjam/openaeo, or point another agent at skills/openaeo/SKILL.md; the helper scripts need only Python 3, and the knowledge/ folder holds the method, playbooks and anonymised case studies on its own.",
+      },
+      {
         title: "Copybook",
         href: "https://copybook.page/",
         dateAdded: "2026-11-28",
