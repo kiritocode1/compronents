@@ -6958,6 +6958,23 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "CSS and shape generators",
     links: [
       {
+        title: "Grid Playground",
+        href: "https://gridplayground.com/",
+        dateAdded: "2026-12-01",
+        kind: "tool",
+        stack: ["canvas", "html", "react"],
+        useFor: [
+          "generative dot grid patterns",
+          "layered grid pattern backgrounds",
+          "ascii and halftone pattern art",
+          "animated noise pattern backgrounds",
+          "export pattern as html or png",
+          "pattern background react component",
+        ],
+        description:
+          "Grid Playground (the page is titled Dot grid) is a browser canvas tool for building generative patterns from stacked layers of marks on a grid. Each layer picks a shape (dot, triangle, rectangle, rounded star, rounded square, binary or ASCII characters) and a fill mode such as smooth noise, fractal, snakes, connected blobs, drift, gradient or an uploaded image, with size, gap, cutoff, density, zone and speed controls. It ships 16 presets including Halftone fade, Route map, Survey map, Teletext and Star lattice, a random system generator with curated palettes, undo and presets saved in local storage. Patterns export as a self-contained animated HTML file, a React component that wraps it in an iframe, or a PNG at 1x to 4x scale.",
+      },
+      {
         title: "Cascade (Design Surface)",
         href: "https://designsurface.dev/cascade",
         dateAdded: "2026-07-14",
