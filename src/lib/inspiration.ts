@@ -9087,6 +9087,24 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "WebGL, shaders and creative coding",
     links: [
       {
+        title: "img-auto-parallax",
+        href: "https://img-auto-parallax.vercel.app/",
+        dateAdded: "2026-12-01",
+        kind: "library",
+        stack: ["webgpu", "typescript", "onnx", "vite", "vgpu", "node"],
+        useFor: [
+          "depth parallax on photos",
+          "pointer and gyro image parallax",
+          "in-browser depth estimation",
+          "depth of field blur on hover",
+          "lock screen depth effect",
+          "precompiled depth maps at build time",
+          "drop-in img custom element",
+        ],
+        description:
+          "img-auto-parallax by Anthony Fu is an MIT-licensed <img-auto-parallax> custom element that estimates a depth map on the GPU with WebGPU and shifts the photo by depth as the pointer or phone tilt moves. Depth Anything V2 small and FastDepth ship inside the package (MiDaS loads on demand), and a Vite plugin, CLI or Node API can precompute grayscale depth maps at build time so pages load no model. Attributes cover strength, focus-depth, defocus for pointer-driven depth of field, trigger modes such as page-hover and gyro, idle sway, and foreground and background layers for a lock-screen style clock between them. Without WebGPU or HTTPS every element stays a plain <img>.",
+      },
+      {
         title: "GLSL Studies",
         href: "https://github.com/gokayfem/glsl-studies",
         dateAdded: "2026-11-29",
