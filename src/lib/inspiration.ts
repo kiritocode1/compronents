@@ -18168,6 +18168,25 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Agent skills directories",
     links: [
       {
+        title: "ibelick skills",
+        href: "https://github.com/ibelick/skills",
+        dateAdded: "2026-12-03",
+        kind: "skill",
+        stack: ["claude-code", "codex", "opencode"],
+        useFor: [
+          "photograph a website on a realistic laptop",
+          "product film of a website",
+          "device frame mockups for screenshots",
+          "canvas to compare component variants",
+          "document design tokens in design.md",
+          "fix ui accessibility issues",
+          "fix page metadata and social share cards",
+          "highlight reels of coding agent sessions",
+        ],
+        description:
+          "ibelick/skills is Julien Thibeaut's MIT-licensed set of 13 agent skills for design and product work, also browsable on UI Skills. It covers UI cleanup and audits (baseline-ui, improve-ui, fixing-accessibility, fixing-metadata, fixing-motion-performance), a DESIGN.md writer, pan-and-zoom canvases for comparing ideas or a project's existing components, and device-frames for placing screenshots, videos or live UI in phone, tablet, laptop and display hardware. photographing-software and filming-software render a site on a 3D device lit by a real HDRI room with optical depth of field, as stills or as frame-by-frame MP4 product films joined by hard cuts, and session-reels turns past coding-agent sessions into a local swipeable feed of reels with reviewed MP4 export. Install the set with npx skills add ibelick/skills; ui-skills-root picks the smallest useful set of UI skills for a task through the ui-skills CLI.",
+      },
+      {
         title: "OpenAEO",
         href: "https://github.com/wespreadjam/openaeo",
         dateAdded: "2026-12-02",
