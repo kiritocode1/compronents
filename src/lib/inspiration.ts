@@ -2778,6 +2778,25 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Component demos and micro-interactions",
     links: [
       {
+        title: "Microinteractions",
+        href: "https://microinteractions.dev/",
+        dateAdded: "2026-12-05",
+        kind: "library",
+        stack: ["react", "tailwind", "css", "shadcn"],
+        useFor: [
+          "copy paste microinteractions",
+          "shadcn microinteraction registry",
+          "text swap button",
+          "hold to confirm button",
+          "drag to reorder list",
+          "tab indicator animation",
+          "edge aware tooltip",
+          "microinteraction timing notes",
+        ],
+        description:
+          "Microinteractions is Juan Di Nella's open source collection of 14 UI interaction studies, each with a live demo, timing notes and copyable HTML, CSS, JavaScript and Tailwind code. Categories cover actions, navigation, toggles and choices, values, disclosure and direct manipulation, with studies such as a text swap button that keeps its width, a 1,200ms hold to confirm, a gooey radio group, an edge-aware tooltip and drag to reorder. Every study documents trigger, duration and easing, for example a 220ms ease-out-quint label swap that returns in 160ms and crossfades instead of sliding under reduced motion. React versions install through shadcn from the site's registry, and the source is on GitHub.",
+      },
+      {
         title: "HeyPCB Explore",
         href: "https://heypcb.ai/explore",
         dateAdded: "2026-11-30",
@@ -3841,6 +3860,24 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Interface design guidelines and craft",
     links: [
+      {
+        title: "Interface Lineage",
+        href: "https://interfacelineage.com/",
+        dateAdded: "2026-12-05",
+        kind: "library",
+        stack: ["design", "mcp"],
+        useFor: [
+          "interface history and patterns",
+          "pull to refresh origin",
+          "safe triangle menu pattern",
+          "ipod click wheel history",
+          "interface pattern names for prompts",
+          "ai readable interface library",
+          "mcp interface pattern access",
+        ],
+        description:
+          "Interface Lineage is Johannes Mutter's library of more than 500 interface teardowns, patterns and principles that trace how interactions were invented and reused, from the iPhone's 2007 inertial scrolling to pull-to-refresh and the 1987 safe triangle for submenus. Each entry names the problem, shows a live demo and connects the pattern to its ancestors, so a designer can find the vocabulary for a behavior before prompting an AI. The site is free to read after signing in, and a 199 euro founding membership adds MCP access so an agent can search the library. Entries include the iPod click wheel, availability rosters and honest versus theater progress.",
+      },
       {
         title: "The Invisible Shape",
         href: "https://sorenblank.com/craft/the-invisible-shape",
@@ -5519,6 +5556,25 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Portfolios and studios",
     links: [
+      {
+        title: "wowww",
+        href: "https://wowww.art/",
+        dateAdded: "2026-12-05",
+        kind: "portfolio",
+        stack: ["nextjs", "webgl"],
+        useFor: [
+          "madrid design studio website",
+          "webgl studio portfolio",
+          "3d ecommerce site reference",
+          "playful motion website",
+          "accessible motion toggle",
+          "reduce lag webgl toggle",
+          "nextjs webgl studio",
+        ],
+        style: ["marketing-motion", "maximalist"],
+        description:
+          "wowww is a Madrid design studio that designs and builds websites, brands, apps and interactive 3D in Next.js and WebGL. Its work index includes Scound, a 3D pixel streetwear store, Convexity inventory software, javiitools creative tools, dump photo editor, mtioon AI video editor and Creator Creator. The site itself is a portfolio reference with large display type, oversized project cards, a client marquee and a brief form that folds into an envelope. Two header toggles switch an accessibility mode for still pages, plain scroll and clear focus, and a reduce lag mode that drops shaders for a lighter page.",
+      },
       {
         title: "Anirudh Pareek",
         href: "https://www.anirudh.info/",
@@ -8552,6 +8608,41 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Design essays and culture",
     links: [
       {
+        title: "Google in the AI Era",
+        href: "https://design.google/library/google-ai-era-visual-identity",
+        dateAdded: "2026-12-05",
+        kind: "essay",
+        stack: ["design", "branding"],
+        useFor: [
+          "google brand evolution",
+          "ai era visual identity",
+          "hue shifting color palette",
+          "single hue app icons",
+          "gradient color tokens",
+          "energy metaphor in ui",
+          "google sans flex wordmark",
+        ],
+        description:
+          "Google in the AI Era is a Google Design Library essay on the brand's visual identity update, written by Maggie Zhang with art direction by Beth Abrahamson. It explains the system's organizing metaphor, energy, as translucent layers, luminous color and responsive gradients that signal when software is listening, reasoning or answering. The color work replaces formulaic tints with hand-picked high-luminance pairs that hue-shift into neighboring spectrums, then codifies them as tokens; Workspace icons move from four-color treatment to one dominant hue, which Google says helped people identify apps 20% faster in testing. It also covers the icon silhouettes that survive personalization, the additive third hue where translucent layers overlap, and the Google Sans Flex refinements to the wordmark.",
+      },
+      {
+        title: "Estefan Richter",
+        href: "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+        dateAdded: "2026-12-05",
+        kind: "essay",
+        stack: ["design", "graphic-design"],
+        useFor: [
+          "estefan richter graphic design",
+          "geometric poster design",
+          "metrocard redesign",
+          "clock poster series",
+          "graphic design portfolio interview",
+          "ephemera inspired design",
+        ],
+        description:
+          "It's Nice That profiles Estefan Richter, a Brazilian graphic designer based in Amsterdam whose geometric work turns everyday ephemera into posters, zines, stamps and animations. The December 3, 2026 article by Paul Moore covers his clock series, redesigned transit cards for the MetroCard, Suica, Oyster and OV-chipkaart, a zine made during 20 days away from his cat Carlos, Dutch postage stamps and The City Object Compendium, a sculpture of traffic mirrors, traffic lights and a basketball hoop. Richter cites Bráulio Amado, Shigeo Fukuda and Tom Sachs as influences and describes collecting tickets and small objects that carry emotional memory. The piece links to his portfolio at estrichter.com.",
+      },
+      {
         title: "visualrambling.space",
         href: "https://visualrambling.space/",
         dateAdded: "2026-08-29",
@@ -9103,6 +9194,24 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "WebGL, shaders and creative coding",
     links: [
+      {
+        title: "Lettra",
+        href: "https://lettra.dev/docs",
+        dateAdded: "2026-12-05",
+        kind: "library",
+        stack: ["three", "webgpu", "webgl", "typescript", "msdf"],
+        useFor: [
+          "msdf text in three.js",
+          "webgpu text rendering",
+          "3d text effects",
+          "erosion wipe text reveal",
+          "glyph scramble effect",
+          "text that stays sharp in 3d",
+          "kerned text on the gpu",
+        ],
+        description:
+          "Lettra is JOYCO's MIT-licensed text renderer for Three.js that draws kerned text from a font baked once into a multi-channel signed distance field, with no runtime shaper or wasm. A bake command turns a TTF into a PNG atlas and metrics JSON with kerning pairs, then a typed CPU layout handles wrapping, alignment and letter spacing while the GPU material takes the median of the atlas channels. It supports font families, spans in a paragraph, live string swaps and opt-in TSL effects such as an erosion wipe, glyph scramble and a composed tear effect, plus drive from any node such as audio level or cursor distance. It requires three/webgpu and also runs on the WebGL2 fallback, and it covers Latin scripts only, without complex shaping, bidi or color emoji.",
+      },
       {
         title: "img-auto-parallax",
         href: "https://img-auto-parallax.vercel.app/",
@@ -11562,6 +11671,24 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "AI agent platforms and infrastructure",
     links: [
       {
+        title: "Pullfrog",
+        href: "https://pullfrog.com/",
+        dateAdded: "2026-12-05",
+        kind: "tool",
+        stack: ["github-actions", "mcp", "agents"],
+        useFor: [
+          "ai pr review bot",
+          "github actions coding agent",
+          "autofix ci failures",
+          "issue triage agent",
+          "byok code review",
+          "mcp github tools",
+          "at mention agent in github",
+        ],
+        description:
+          "Pullfrog is an open source GitHub bot from Variadic that runs AI agents on a repository through GitHub Actions, triggered by opened pull requests, new issues, submitted reviews, CI failures or an @pullfrog mention. The agent gets a purpose-built MCP server for git and GitHub operations, a headless browser for screenshots and end-to-end tests, and shell commands in an isolated subprocess without sensitive environment variables. Configure reviews, review responses, issue triage, plans, CI autofixes and merge conflict fixes from the dashboard, or bring your own key or existing Claude, ChatGPT, Grok or other provider plan. Personal accounts and public repositories are free, organizations pay $30 per month, and the source is at github.com/pullfrog/pullfrog.",
+      },
+      {
         title: "screen-relay",
         href: "https://github.com/vercel-labs/screen-relay",
         dateAdded: "2026-11-24",
@@ -12935,6 +13062,24 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Infrastructure, observability and runtimes",
     links: [
+      {
+        title: "workerd",
+        href: "https://workerd.dev/",
+        dateAdded: "2026-12-05",
+        kind: "tool",
+        stack: ["cloudflare", "workers", "durable-objects", "sqlite", "javascript"],
+        useFor: [
+          "self host durable objects",
+          "run cloudflare workers locally",
+          "workerd runtime",
+          "durable objects on sqlite",
+          "experimental durable object cluster",
+          "workers runtime on your own machines",
+          "wrangler config runtime",
+        ],
+        description:
+          "workerd is the open source JavaScript runtime behind Cloudflare Workers, packaged so you can run Workers and Durable Objects on your own machines from a project's Wrangler configuration. One instance keeps each Durable Object's SQLite database on local disk; several instances that share an object store bucket form a cluster, currently experimental, with one leader per object and writes acknowledged only after the bucket holds them. The docs cover a counter service in a few files, a three-machine cluster behind a private network, Kubernetes, telemetry and the Cloudflare compatibility gaps, and they ship as Markdown with an llms.txt index. It is Apache-2.0 and explicitly not a hardened sandbox, so untrusted code still belongs in a virtual machine.",
+      },
       {
         title: "unkernel",
         href: "https://unkernel.dev/",
