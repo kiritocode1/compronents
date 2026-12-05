@@ -13923,6 +13923,25 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Developer tools and utilities",
     links: [
       {
+        title: "Is my website post-quantum?",
+        href: "https://ismywebsitepostquantum.vercel.app/",
+        dateAdded: "2026-12-05",
+        kind: "tool",
+        stack: ["mcp"],
+        useFor: [
+          "check if a domain supports post-quantum tls",
+          "inspect an x.509 certificate chain",
+          "detect tls 1.0 and 1.1 support",
+          "check for static rsa key exchange",
+          "score post-quantum readiness",
+          "check for ecdsa p-256 ca chains",
+          "audit certificate lifetime limits",
+          "run domain checks over mcp",
+        ],
+        description:
+          "Is my website post-quantum? is an MIT-licensed TLS probe by Guillermo Rauch that checks whether a public domain negotiates hybrid post-quantum key exchange and inspects the X.509 chain it presents. It sends a real TLS 1.3 ClientHello with an X25519MLKEM768 key share, tests TLS 1.0 and 1.1 acceptance and static RSA, then scores the domain out of 100: 60 points for traffic encryption and 40 for certificate posture and lifetime, graded A+ to F. The same check runs in the browser, through a Streamable HTTP MCP server at /mcp with check_domain, and through GET /api/v1/check?domain=, with complete results cached for five minutes. It covers public hosts only and reports an observable network snapshot, not a compliance certification.",
+      },
+      {
         title: "x18n",
         href: "https://x18n.dev/",
         dateAdded: "2026-10-28",
