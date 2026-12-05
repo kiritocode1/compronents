@@ -11031,6 +11031,25 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "AI tools, agents and search",
     links: [
       {
+        title: "Juice",
+        href: "https://tryjuice.ai/",
+        dateAdded: "2026-12-05",
+        kind: "tool",
+        stack: ["llm", "api", "claude-code", "codex"],
+        useFor: [
+          "generate a designed page from a prompt",
+          "generate a landing page from a prompt",
+          "add design taste to a coding agent",
+          "install the juice plugin for claude code",
+          "call the juice api from a script",
+          "compare juice against frontier models on design",
+          "browse one shot community designs",
+          "reuse a community design as reference",
+        ],
+        description:
+          "Juice is a design-focused LLM from Pietro Schirano, trained to reason like a designer rather than a general assistant. Give it a prompt for a landing page, web app, mobile screen or slide and it returns one self-contained HTML page with copy and generated images hosted for you, either in the research preview playground or through the API at api.tryjuice.ai/v1/generations. The playground also holds a community gallery of one-shot designs you can open, reuse as a prompt and copy code from, and the same model ships as a plugin for Claude, ChatGPT and CLI agents such as Claude Code, Codex and Antigravity. Its Slop Off benchmark reports 82% agreement with expert designers on separating strong pages from weak ones, with one-shot comparisons against Claude Opus 5.5, GPT-6.2 Astra, Gemini 4 Carbon and Muse Spark 1.3.",
+      },
+      {
         title: "Modulify",
         href: "https://modulify.ai/",
         dateAdded: "2026-11-08",
