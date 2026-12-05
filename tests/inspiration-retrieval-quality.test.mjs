@@ -105,6 +105,9 @@ test("less vibe coded preserves the established interface-craft intent", async (
         // Design-system reference; entered the catalog 2026-10-17 and now
         // sits in the top five for this query.
         "Interfere Design System",
+        // Interface-pattern library; entered the catalog 2026-12-05 and now
+        // sits in the top five for this query.
+        "Interface Lineage",
       ].includes(title),
     ),
     `Returned: ${hits.join(", ") || "nothing"}`,
