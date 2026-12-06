@@ -467,6 +467,25 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "JavaScript and TypeScript",
     links: [
       {
+        title: "Multithreaded JavaScript",
+        href: "https://blog.arv.tools/archives/2026/11/02/18.35.20/",
+        dateAdded: "2026-12-06",
+        kind: "essay",
+        stack: ["javascript", "typescript", "webassembly"],
+        useFor: [
+          "multithreaded javascript",
+          "shared memory threads in javascript",
+          "javascript shared heap",
+          "shared memory instead of web workers",
+          "typescript thread checker",
+          "tc39 structs proposal",
+          "shared structs javascript",
+          "wasm threads playground",
+        ],
+        description:
+          "Erik Arvidsson's account of building shared-memory threads for JavaScript three times, each version giving up part of the model to run today. It starts from the shared-everything design in Filip Pizlo's Concurrent JavaScript post and Jarred Sumner's JavaScriptCore thread PR, where threads share one heap, global and module graph, reads never lock, and a cross-thread write hands the object over while races stay crash-free. The three builds are a Porffor fork with Thread, Lock and Condition over a single collected heap, @arv/threads with Sending and Shared types plus a checker on stock TypeScript 7.1, and @arv/structs following the TC39 structs proposal with shared struct, Atomics.Mutex and Atomics.Condition. Each ships a browser playground, and the post reports the cost of the approach: Porffor threaded programs run 0 to 7% slower, and an 800-body N-body step takes 29, 15, 8 and 6 ms on 1, 2, 4 and 8 threads.",
+      },
+      {
         title: "Motherload",
         href: "https://motherload.dev/",
         dateAdded: "2026-10-29",
