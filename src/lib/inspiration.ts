@@ -12403,6 +12403,24 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Backend engineering",
     links: [
       {
+        title: "Anti-Decay Programming",
+        href: "https://www.johnnunemaker.com/anti-decay-programming/",
+        dateAdded: "2026-12-15",
+        kind: "essay",
+        useFor: [
+          "avoid network calls",
+          "limit everything",
+          "reduce application decay",
+          "batch database queries",
+          "set request timeouts",
+          "background unbounded work",
+          "cap user actions",
+          "set data retention policy",
+        ],
+        description:
+          "Anti-Decay Programming is a January 2016 essay by John Nunemaker, updated in May 2024, about keeping applications from slowing down as they grow. It argues for removing data that is interesting rather than useful, batching queries to avoid N+1s, setting low connect and read timeouts, and moving work out of web requests into queues. The second principle is to limit everything, including SELECTs, UPDATEs and DELETEs, message queues, user actions and retained data, with rate, size, duration, IP, resource and concurrency limits at each layer. Nunemaker draws examples from SpeakerDeck and GitHub, including batched writes that check replication lag and a cron that archives read notifications.",
+      },
+      {
         title: "Backends on Vercel: Python, containers, and Daemons",
         href: "https://vercel.com/blog/backends-on-vercel-python-containers-and-daemons",
         dateAdded: "2026-10-17",
@@ -13100,6 +13118,25 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Infrastructure, observability and runtimes",
     links: [
+      {
+        title: "nunes",
+        href: "https://github.com/jnunemaker/nunes",
+        dateAdded: "2026-12-15",
+        kind: "tool",
+        stack: ["ruby", "rails", "statsd", "instrumental"],
+        useFor: [
+          "instrument rails requests",
+          "measure sql query timing",
+          "track cache hits and misses",
+          "time view and partial rendering",
+          "send metrics to statsd",
+          "send metrics to instrumental",
+          "instrument custom methods",
+          "write a metrics adapter",
+        ],
+        description:
+          "nunes is John Nunemaker's Ruby gem that instruments Rails applications and sends counters and timers to StatsD or Instrumental. It subscribes to ActiveSupport notifications for controllers, views, mailers, SQL and cache operations, then emits metrics such as action_controller.runtime.db, active_record.sql.select and active_support.cache.hit. The README also shows how to time your own methods by extending Nunes::Instrumentable and how to write an adapter for another metrics service. The repository is MIT licensed and states support for Ruby 2.0 and Rails 4.2 or 5.0, with version 0.3.1 for Rails 3.2.",
+      },
       {
         title: "workerd",
         href: "https://workerd.dev/",
