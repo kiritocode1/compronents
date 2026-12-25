@@ -1,5 +1,42 @@
 import { expandQuery, STYLE_PHRASE_MAP } from "../inspiration-meta.ts";
 import { tokenize } from "../inspiration-rank.ts";
+import type { ResourceType } from "./types.ts";
+
+// Words that name WHAT KIND of resource is wanted, not its topic. "small react
+// hooks library" means topic "react hooks", type library, size small. Left in
+// the terms, "library" or "blog" had to appear in a description to count, which
+// is why kind-shaped asks returned whatever used the word. Order matters: the
+// longer phrase claims its words first ("component library" before "component",
+// "blog post" before "blog").
+const TYPE_WORDS: readonly [RegExp, readonly ResourceType[]][] = [
+  [
+    /\b(?:components? librar(?:y|ies)|ui kits?|component kits?|(?:ui|shadcn|component) blocks)\b/gi,
+    ["component-library"],
+  ],
+  [/\bcomponents?\b/gi, ["component", "component-library"]],
+  [/\b(?:librar(?:y|ies)|npm packages?)\b/gi, ["library"]],
+  [/\b(?:blog posts?|articles?|essays?|write-?ups?)\b/gi, ["article", "blog"]],
+  [/\b(?:blogs?|newsletters?)\b/gi, ["blog"]],
+];
+const SMALL = "\\b(?:small|tiny|lightweight|light-weight|minimal|micro|zero[- ]dependency)\\b";
+
+/** The asked-for resource types and size, plus the text with those words removed. */
+export function typeIntent(text: string) {
+  const types = new Set<ResourceType>();
+  let rest = text;
+  for (const [pattern, mapped] of TYPE_WORDS) {
+    rest = rest.replace(pattern, () => {
+      for (const type of mapped) types.add(type);
+      return " ";
+    });
+  }
+  // Size only constrains things that have a size; "small blog" is a topic word.
+  const sized = [...types].some((type) => type !== "blog" && type !== "article");
+  // Fresh regexes per call: a shared /g regex keeps lastIndex between queries.
+  const small = sized && new RegExp(SMALL, "i").test(rest);
+  if (small) rest = rest.replace(new RegExp(SMALL, "gi"), " ");
+  return { types: [...types], small, rest: rest.replace(/\s+/g, " ").trim() };
+}
 
 // These are equivalent words, not related technologies or category defaults.
 const WORD_FORMS = [
@@ -118,7 +155,10 @@ export function analyzeQuery(text: string) {
       },
     )
     .trim();
-  let terms = queryTerms(positive).slice(0, 32);
+  // Type and size words become filters (see typeIntent), so they leave the
+  // terms a resource must cover. Lexical recall still uses `positive`.
+  const intent = typeIntent(positive);
+  let terms = queryTerms(intent.rest).slice(0, 32);
   // RAG already includes retrieval; educational verbs do not constrain internals.
   if (terms.includes("rag"))
     terms = terms.filter((term) => term !== "retrieve");
@@ -154,6 +194,8 @@ export function analyzeQuery(text: string) {
   return {
     positive,
     terms,
+    types: intent.types,
+    small: intent.small,
     excluded,
     technology,
     phrases,

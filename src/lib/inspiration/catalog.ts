@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { inspirationGroups } from "../inspiration.ts";
 import { inspirationPickId } from "../inspiration-id.ts";
 import { resolveFacets } from "../inspiration-meta.ts";
+import { enrichment } from "./enrichment.ts";
 import type { Resource } from "./types.ts";
 
 /** Derive a license token from description text. Descriptions state it
@@ -41,6 +42,7 @@ export function resourceId(href: string): string {
   return `res_${createHash("sha256").update(canonicalUrl(href)).digest("hex").slice(0, 24)}`;
 }
 
+/** Searchable text: feeds search_text, the tsvector and the embedding. */
 export function resourceText(resource: Resource): string {
   return [
     resource.title,
@@ -49,6 +51,8 @@ export function resourceText(resource: Resource): string {
     ...resource.kind,
     ...resource.stack,
     ...resource.useFor,
+    ...(resource.type ?? []),
+    ...(resource.reachFor ?? []),
   ].join(" ");
 }
 
@@ -70,8 +74,13 @@ export function seedCatalog(): Resource[] {
       }
       const facets = resolveFacets(group.title, link);
       const description = link.description ?? "";
+      const id = resourceId(href);
+      const labels = enrichment[id];
       byUrl.set(href, {
-        id: resourceId(href),
+        id,
+        type: labels?.type ?? [],
+        size: labels?.size ?? null,
+        reachFor: labels?.reachFor ?? [],
         aliases: [alias],
         title: link.title,
         href,

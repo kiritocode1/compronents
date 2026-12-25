@@ -64,6 +64,14 @@ function normalized(text: string) {
   return text.toLowerCase().trim().replace(/\s+/g, " ");
 }
 
+/** True when the resource is the type and size the query asked for (typeIntent). */
+function fitsIntent(resource: Resource, query: QueryAnalysis) {
+  const types = resource.type ?? [];
+  if (query.types.length && !types.some((type) => query.types.includes(type)))
+    return false;
+  return !query.small || resource.size === "small";
+}
+
 function exactResource(resource: Resource, query: string) {
   const q = normalized(query);
   return (
@@ -355,7 +363,12 @@ export async function retrieve(
         )
       )
         continue;
-      if (request.kind && !resource.kind.includes(request.kind)) continue;
+      if (
+        request.kind &&
+        !resource.kind.includes(request.kind) &&
+        !(resource.type ?? []).some((type) => type === request.kind)
+      )
+        continue;
       if (
         request.stack &&
         !resource.stack.some(
@@ -397,6 +410,16 @@ export async function retrieve(
       )
         continue;
       const directSupport = coverage(terms, evidenceText);
+      // reachFor phrases are written in the words of the need, so one phrase
+      // covering the terms is the strongest sign this is the pick.
+      const reachSupport = terms.length
+        ? Math.max(
+            0,
+            ...(resource.reachFor ?? []).map((phrase) =>
+              coverage(terms, phrase),
+            ),
+          )
+        : 0;
       const explicitIntent =
         terms.length > 0 &&
         resource.useFor.some((value) => coverage(terms, value) === 1);
@@ -421,33 +444,48 @@ export async function retrieve(
             : 0,
         ),
       );
+      // The asked-for type counts as one more query term, met when the resource
+      // fits it. Before typeIntent, "component" in "modal dialog component" was
+      // a term the resource covered; dropping it must not make the rest stricter.
+      const intentTerm = query.types.length || query.small ? 1 : 0;
+      const intentMet = intentTerm && fitsIntent(resource, query) ? 1 : 0;
+      const withIntent = (value: number) =>
+        intentTerm
+          ? (value * terms.length + intentMet) / (terms.length + 1)
+          : value;
       const literalEligible =
         (!(query.style && terms.length === 1) || explicitIntent) &&
-        Math.min(directSupport, localSupport) >=
-          requiredCoverage(mode, terms.length);
+        withIntent(Math.min(directSupport, localSupport)) >=
+          requiredCoverage(mode, terms.length + intentTerm);
       const support =
         query.style && terms.length === 1 && !explicitIntent
           ? expandedSupport
-          : Math.max(directSupport, expandedSupport);
+          : Math.max(directSupport, expandedSupport, reachSupport);
       const titleSupport = terms.length ? coverage(terms, resource.title) : 0;
       const categoryMatch = resource.categories.some(
         (c) => normalized(c) === normalized(text),
       );
-      const required = requiredCoverage(mode, terms.length);
+      const required = requiredCoverage(mode, terms.length + intentTerm);
       const textEligible =
         exact ||
         categoryMatch ||
         !text ||
         literalEligible ||
+        withIntent(reachSupport) >= required ||
         expandedSupport >= 0.8;
       // Semantic candidates now reach recommend too. Whether they are shown there
       // is decided after sorting, once it is known if anything verified exists.
       if (!textEligible && !semanticIds.has(resource.id)) continue;
-      if (!exact && terms.length === 0 && text && !categoryMatch) continue;
+      // A query that is only an intent ("components", "small libraries") has no
+      // topic terms left; it browses its type instead of returning nothing.
+      const intentOnly = query.types.length > 0 && fitsIntent(resource, query);
+      if (!exact && terms.length === 0 && text && !categoryMatch && !intentOnly)
+        continue;
       const related = !textEligible;
       const base =
         (rrf.get(resource.id) ?? 0) * 0.3 +
         support * 0.1 +
+        reachSupport * 0.08 +
         titleSupport * 0.06 +
         (categoryMatch ? 0.05 : 0);
       const boost =
@@ -474,6 +512,11 @@ export async function retrieve(
                 : evidence.some((p) => coverage(terms, p.text) >= required)
                   ? "Matching source passage"
                   : "Matching catalog description",
+          ...((query.types.length || query.small) && fitsIntent(resource, query)
+            ? [
+                `Asked-for type: ${[query.small ? "small" : "", (resource.type ?? []).join(", ")].filter(Boolean).join(" ")}`,
+              ]
+            : []),
           ...(boost > 0
             ? ["Your preference raised this relevant result"]
             : boost < 0
@@ -573,7 +616,15 @@ export async function retrieve(
           orderable.map((hit) => ({
             id: hit.resource.id,
             title: hit.resource.title,
-            description: hit.resource.description,
+            // Lead with what it is and when to reach for it; the blurb alone
+            // says what a resource is, not which task it answers.
+            description: [
+              (hit.resource.type ?? []).join("/"),
+              (hit.resource.reachFor ?? []).slice(0, 3).join("; "),
+              hit.resource.description,
+            ]
+              .filter(Boolean)
+              .join(" | "),
             categories: hit.resource.categories,
           })),
         );
@@ -592,6 +643,13 @@ export async function retrieve(
           result.notice = "Rerank unavailable. Showing ranked matches.";
       }
     }
+  }
+  // Asked-for type and size come first, after rerank so a model cannot undo it.
+  // Exact title lookups stay on top; order is otherwise kept (stable sort).
+  if (query.types.length || query.small) {
+    const rank = (hit: RetrievalHit) =>
+      hit.match === "exact" ? 0 : fitsIntent(hit.resource, query) ? 1 : 2;
+    candidates = candidates.toSorted((a, b) => rank(a) - rank(b));
   }
   if (mode === "discover") {
     const categories = new Map<string, number>();
