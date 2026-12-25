@@ -12803,6 +12803,24 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Databases and storage",
     links: [
       {
+        title: "QuickQuery: A Distributed SQL Engine on Serverless Functions",
+        href: "https://arxiv.org/pdf/2612.34652",
+        dateAdded: "2026-12-25",
+        kind: "essay",
+        stack: ["rust", "datafusion", "arrow", "aws-lambda", "s3", "parquet"],
+        useFor: [
+          "serverless sql engine design",
+          "distributed query execution on aws lambda",
+          "shuffle data through s3",
+          "tpc-h on serverless functions",
+          "serverless versus athena cost",
+          "working within lambda memory and time limits",
+          "coordinator takeover from an event log",
+        ],
+        description:
+          "Paper by Dmitry Kuznetsov and Assaf Natanzon of Eon, submitted to arXiv in December 2026, presenting QuickQuery, a distributed SQL engine on AWS Lambda that runs all 22 TPC-H queries at 1 TB and 10 TB, where the function-based engines it surveys, such as Starling, Lambada and Skyrise, report only some of them at 1 TB. It is written in Rust on Apache DataFusion: a coordinator function splits each query into tasks for worker functions, which exchange data through S3 with each task writing its output as one object, while task assignments travel over a direct UDP connection opened with hole punching. A task that runs out of memory fails alone and is retried on a larger function, and the coordinator records its progress in S3 so a new coordinator can take over before Lambda's 15-minute limit. At 1 TB it ran the suite at 44% of Athena's cost in 29% of its time, and at 10 TB at 45% of Athena's price in 13% of its time; it runs in production at Eon over database backups and a managed data lake, and its code is not public.",
+      },
+      {
         title: "Making 768 servers look like 1",
         href: "https://planetscale.com/blog/making-768-servers-look-like-1",
         dateAdded: "2026-12-25",
