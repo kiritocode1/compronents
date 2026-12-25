@@ -17,6 +17,14 @@ export function deriveLicense(description: string): string {
   if (/\bisc\b/i.test(text)) return "isc";
   if (/\bcc0\b/i.test(text)) return "cc0";
   if (/polyform/i.test(text)) return "polyform-noncommercial";
+  // Creative Commons only when stated as the resource's own license
+  // ("licensed CC BY-NC-ND", "under a CC BY-SA 4.0"), so "CC-BY licensed
+  // images" does not count. Checked before /commercial/, which would
+  // otherwise claim "NonCommercial".
+  const cc = text.match(
+    /\b(?:licensed|under|is)\s+(?:an?\s+|the\s+)?(cc[\s-]by(?:[\s-](?:nc|nd|sa))*(?:[\s-]\d\.\d)?)/i,
+  );
+  if (cc) return cc[1].toLowerCase().replace(/\s+/g, "-");
   if (/commercial/i.test(text)) return "commercial";
   return "unknown";
 }

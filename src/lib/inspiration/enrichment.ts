@@ -6,6 +6,36 @@
 import type { Enrichment } from "./types.ts";
 
 export const enrichment: Readonly<Record<string, Enrichment>> = {
+ "res_0e9ccfae9bf012e678db1249": {
+  "type": [
+   "article"
+  ],
+  "size": null,
+  "reachFor": [
+   "typography guide for ui",
+   "spacing and visual hierarchy",
+   "comfortable line length and line height",
+   "headline tracking and kerning",
+   "small type scale for dense apps",
+   "text-wrap pretty and line breaks",
+   "font loading without layout shift"
+  ]
+ },
+ "res_64e1ea295d719b86ac39dd17": {
+  "type": [
+   "course"
+  ],
+  "size": null,
+  "reachFor": [
+   "free computer systems textbook",
+   "learn how c maps to assembly",
+   "pointers and memory in c",
+   "x86-64 and arm assembly basics",
+   "caches and the memory hierarchy",
+   "operating systems and virtual memory",
+   "threads and parallel programming"
+  ]
+ },
  "res_000c1b60518579f870404617": {
   "type": [
    "article"

@@ -3914,6 +3914,24 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Interface design guidelines and craft",
     links: [
       {
+        title: "Typography, Notes by Cuvii",
+        href: "https://cuvii.dev/notes/typography/",
+        dateAdded: "2026-12-25",
+        kind: "essay",
+        useFor: [
+          "typography for interfaces",
+          "visual hierarchy with spacing",
+          "line length and line height",
+          "letter spacing and kerning",
+          "choose a ui type scale",
+          "compare perceived font size",
+          "balance line breaks and rag",
+          "avoid font loading layout shift",
+        ],
+        description:
+          "The typography chapter of Cuvii's Interface Notes, a series that also covers tokens, color, icons, layout, motion and working with agents. It explains how spacing builds hierarchy (22px above a heading and 6px below it ties the heading to its paragraph), why a reading column of 45ch to 65ch is comfortable, and why large headlines need tighter line height and tracking than body text. Interactive demos let you toggle weight, color and size, drag kerning, compare x-heights between Inter and other fonts, and tune a Linear-style paragraph at weight 450. Later sections cover greedy line breaking and text-wrap: pretty, small UI type scales such as 11, 13, 14 and 15px, choosing a typeface from a full screen, and font loading with font-display: swap.",
+      },
+      {
         title: "Interface Lineage",
         href: "https://interfacelineage.com/",
         dateAdded: "2026-12-05",
@@ -13714,6 +13732,24 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Books and fundamentals",
     links: [
+      {
+        title: "Dive into Systems",
+        href: "https://diveintosystems.org/singlepage/",
+        dateAdded: "2026-12-25",
+        kind: "course",
+        stack: ["c"],
+        useFor: [
+          "learn computer systems",
+          "learn c pointers and memory",
+          "debug c with gdb and valgrind",
+          "read x86-64 and arm assembly",
+          "understand caches and memory hierarchy",
+          "learn how an operating system works",
+          "learn pthreads and openmp",
+        ],
+        description:
+          "Dive into Systems is a free online textbook by Suzanne J. Matthews (West Point), Tia Newhall and Kevin C. Webb (Swarthmore College) that introduces computer systems to readers who know only an introductory programming course. It moves from C programming, pointers and debugging with GDB and Valgrind through binary representation, computer architecture, and x86-64, IA32 and ARM assembly to the memory hierarchy, code optimization, the operating system and multithreading with POSIX threads and OpenMP. The last chapters cover GPUs with CUDA, MPI and cloud computing, and most chapters end with exercises. This single-page edition holds the whole book (version 1.2) under a CC BY-NC-ND 4.0 license.",
+      },
       {
         title: "Silk book: Values and functions",
         href: "https://silklang.org/docs/book/values-and-functions",
