@@ -56,6 +56,7 @@ if (command === "help") {
   pnpm inspiration misses [--limit 20]
   pnpm inspiration freshness [--limit 10] [--dry-run]
   pnpm inspiration noul <resource-id-or-url>
+  pnpm inspiration eval <cases.json>
   pnpm inspiration jobs
   pnpm inspiration export
   pnpm inspiration migrate
@@ -80,6 +81,7 @@ Source ingestion is local and text-only. No semantic provider runs unless config
       "misses",
       "freshness",
       "noul",
+      "eval",
       "jobs",
       "export",
       "migrate",
@@ -94,12 +96,12 @@ Source ingestion is local and text-only. No semantic provider runs unless config
     )
       throw new Error("This command does not support --dry-run.");
     if (
-      ["inspect", "preference", "enqueue", "explain", "noul"].includes(
+      ["inspect", "preference", "enqueue", "explain", "noul", "eval"].includes(
         command,
       ) &&
       !argument
     )
-      throw new Error("A resource ID or query is required.");
+      throw new Error("A resource ID, query or cases file is required.");
     const limit = Number(values.limit);
     const maxLimit = command === "backfill" ? 500 : 50;
     if (!Number.isInteger(limit) || limit < 1 || limit > maxLimit)
@@ -247,6 +249,38 @@ Source ingestion is local and text-only. No semantic provider runs unless config
           (input) => evaluate(input),
         ),
       );
+    }
+    // Scores retrieval against real picks: each case is a resource someone
+    // actually chose, with the need-shaped query (recommend, top 5) and the
+    // task-shaped query (discover, top 10) an agent would have sent. Cases
+    // come from private conversations, so the file lives outside the repo.
+    // Case shape: { what, target: "res_…", agentQuery, taskQuery }.
+    if (command === "eval") {
+      const { readFile } = await import("node:fs/promises");
+      const cases = JSON.parse(await readFile(argument, "utf8"));
+      const rankOf = async (query, mode, max, target) => {
+        const found = await retrieve(
+          { query, mode, limit: max },
+          { owner: true },
+          { db },
+        );
+        const at = found.hits.findIndex((hit) => hit.resource.id === target);
+        return at === -1 ? null : at + 1;
+      };
+      const results = [];
+      for (const c of cases) {
+        const need = await rankOf(c.agentQuery, "recommend", 5, c.target);
+        const task = await rankOf(c.taskQuery, "discover", 10, c.target);
+        results.push({ what: c.what, need, task });
+      }
+      const share = (hits) => `${hits}/${results.length}`;
+      print({
+        cases: results.length,
+        needTop5: share(results.filter((r) => r.need).length),
+        taskTop10: share(results.filter((r) => r.task).length),
+        either: share(results.filter((r) => r.need || r.task).length),
+        misses: results.filter((r) => !r.need && !r.task).map((r) => r.what),
+      });
     }
     if (command === "freshness") {
       const queue = await freshnessQueue(db, Math.min(limit, 50));
