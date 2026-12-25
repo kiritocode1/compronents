@@ -6,6 +6,481 @@
 import type { Enrichment } from "./types.ts";
 
 export const enrichment: Readonly<Record<string, Enrichment>> = {
+ "res_9de859bb6d28b74c6bc83180": {
+  "type": [
+   "component-library"
+  ],
+  "size": "medium",
+  "reachFor": [
+   "animated react component library",
+   "accessible dropdown component",
+   "tag input component",
+   "command palette for react",
+   "micro-interactions with headless hooks",
+   "install components with shadcn cli"
+  ]
+ },
+ "res_19f3ec96bd08db82ee9003fb": {
+  "type": [
+   "component-library"
+  ],
+  "size": "medium",
+  "reachFor": [
+   "shadcn component library with motion",
+   "start a new app from a shadcn preset",
+   "animated select and combobox",
+   "radix and base ui component variants",
+   "hover highlight that follows the cursor"
+  ]
+ },
+ "res_5ca69ac3eb3804b1fb15cc72": {
+  "type": [
+   "portfolio"
+  ],
+  "size": null,
+  "reachFor": [
+   "design studio site with a 3d hero",
+   "dark agency website inspiration",
+   "thin top navbar reference",
+   "agency footer with newsletter signup",
+   "dithered visuals on a studio site"
+  ]
+ },
+ "res_f93cabac463b9ef76906fe34": {
+  "type": [
+   "demo"
+  ],
+  "size": null,
+  "reachFor": [
+   "three.js shader examples with source",
+   "react three fiber experiment to copy",
+   "pixelate an image on canvas in react",
+   "transmission material example",
+   "webgl effect demos"
+  ]
+ },
+ "res_ed80916bf3606014602ffc35": {
+  "type": [
+   "demo"
+  ],
+  "size": null,
+  "reachFor": [
+   "2.5d pixel art game reference",
+   "realistic pixel character animation",
+   "pixel art mixed with 3d lighting",
+   "cyberpunk pixel art mood reference"
+  ]
+ },
+ "res_0d09434b854f737445057985": {
+  "type": [
+   "tool"
+  ],
+  "size": null,
+  "reachFor": [
+   "dark saas landing page inspiration",
+   "show product ui on a homepage",
+   "issue tracker for a software team",
+   "product planning tool with coding agents"
+  ]
+ },
+ "res_0d931cdd897d05a3de731ddb": {
+  "type": [
+   "portfolio"
+  ],
+  "size": null,
+  "reachFor": [
+   "branding agency website inspiration",
+   "dark studio homepage with giant wordmark",
+   "how to present agency services",
+   "studio site with case studies and process"
+  ]
+ },
+ "res_76176a3e0a00d187cff0423d": {
+  "type": [
+   "portfolio"
+  ],
+  "size": null,
+  "reachFor": [
+   "bento destination cards",
+   "rounded photo card with text overlay",
+   "big logo footer",
+   "travel search form design"
+  ]
+ },
+ "res_81ecaa790cac9fa6d6847025": {
+  "type": [
+   "article"
+  ],
+  "size": null,
+  "reachFor": [
+   "build a 3d lanyard badge",
+   "draggable card with physics on the web",
+   "rope joints with react three rapier",
+   "conference ticket 3d interaction"
+  ]
+ },
+ "res_4761defe49789f14d3b348a7": {
+  "type": [
+   "component"
+  ],
+  "size": "small",
+  "reachFor": [
+   "react video player modal",
+   "play button that follows cursor",
+   "custom controls for a video in shadcn",
+   "thumbnail that opens full screen video"
+  ]
+ },
+ "res_d4a454c7b1e13a2dd0bc39ed": {
+  "type": [
+   "article",
+   "demo"
+  ],
+  "size": null,
+  "reachFor": [
+   "treat ui layout as a differentiable function",
+   "verify responsive layout for every screen width",
+   "experimental rendering research",
+   "interactive essay on layout math"
+  ]
+ },
+ "res_ff2f38b3cc474faf20a3a82d": {
+  "type": [
+   "tool"
+  ],
+  "size": null,
+  "reachFor": [
+   "download a youtube video from the command line",
+   "save a tweet video",
+   "extract mp3 from a video url",
+   "tui wrapper for yt-dlp"
+  ]
+ },
+ "res_821f71fb6898c9cea2d6586e": {
+  "type": [
+   "component-library",
+   "library"
+  ],
+  "size": "medium",
+  "reachFor": [
+   "build email templates with react",
+   "design a transactional email",
+   "copy an email footer or header block",
+   "render emails for any provider"
+  ]
+ },
+ "res_4350554459a10ade87fb1931": {
+  "type": [
+   "tool"
+  ],
+  "size": null,
+  "reachFor": [
+   "send email from my app",
+   "add password reset emails",
+   "send a newsletter broadcast",
+   "receive inbound email by webhook",
+   "email api for nextjs"
+  ]
+ },
+ "res_cb06cd4cc57c0b4aea89c250": {
+  "type": [
+   "library"
+  ],
+  "size": "small",
+  "reachFor": [
+   "send email with gmail smtp",
+   "send mail from a node script",
+   "attach a file to an email in node",
+   "sign outgoing mail with dkim",
+   "test emails with ethereal"
+  ]
+ },
+ "res_722f1c5535fdcd19675be752": {
+  "type": [
+   "library"
+  ],
+  "size": "medium",
+  "reachFor": [
+   "style a site with utility classes",
+   "add dark mode variants",
+   "use container queries",
+   "customize design tokens in css"
+  ]
+ },
+ "res_b41f220a566f53f8d5c16208": {
+  "type": [
+   "library",
+   "asset"
+  ],
+  "size": "large",
+  "reachFor": [
+   "find icons for a react app",
+   "get duotone or solid icon variants",
+   "use icons in figma",
+   "free stroke rounded icon set"
+  ]
+ },
+ "res_c96001c5d15014c96edbbcf1": {
+  "type": [
+   "directory",
+   "tool"
+  ],
+  "size": null,
+  "reachFor": [
+   "search icons across many sets",
+   "let my agent find an icon",
+   "add one icon via shadcn",
+   "check an icon set license"
+  ]
+ },
+ "res_4628814d9f274c78228026be": {
+  "type": [
+   "library",
+   "tool"
+  ],
+  "size": "medium",
+  "reachFor": [
+   "draw a flowchart from text",
+   "add a diagram to markdown docs",
+   "generate a sequence diagram",
+   "document a database schema as an er diagram"
+  ]
+ },
+ "res_0887223155624e4490cc7905": {
+  "type": [
+   "library"
+  ],
+  "size": "small",
+  "reachFor": [
+   "fetch data in react with caching",
+   "refetch when the tab regains focus",
+   "poll an api from a component",
+   "do optimistic updates"
+  ]
+ },
+ "res_612a3f15e7abdad6f18bf1df": {
+  "type": [
+   "library"
+  ],
+  "size": "small",
+  "reachFor": [
+   "type safe environment variables",
+   "validate env in nextjs",
+   "stop deploys with missing env vars",
+   "keep server secrets off the client"
+  ]
+ },
+ "res_4570a1df8c0216c6d15acf6e": {
+  "type": [
+   "component"
+  ],
+  "size": "medium",
+  "reachFor": [
+   "add a gantt chart in react",
+   "show a product roadmap timeline",
+   "drag bars to reschedule features",
+   "plan sprints on a timeline"
+  ]
+ },
+ "res_d362dc33614784cb3204520d": {
+  "type": [
+   "library",
+   "tool"
+  ],
+  "size": "large",
+  "reachFor": [
+   "add a cms to my nextjs app",
+   "get an admin panel without building one",
+   "replace fields in a cms admin ui",
+   "self host a typescript headless cms"
+  ]
+ },
+ "res_2ec2835dab81d9b16cb2ceee": {
+  "type": [
+   "tool"
+  ],
+  "size": null,
+  "reachFor": [
+   "view data in my local database",
+   "gui for a drizzle project",
+   "host a database admin on a vps",
+   "embed a table editor in a product"
+  ]
+ },
+ "res_ae5d594256a23f537761431d": {
+  "type": [
+   "tool"
+  ],
+  "size": null,
+  "reachFor": [
+   "replace postman with a local api client",
+   "commit api requests to git",
+   "run api tests from the command line",
+   "send grpc or websocket requests"
+  ]
+ },
+ "res_c4e59a9337892e10a37b2569": {
+  "type": [
+   "tool"
+  ],
+  "size": null,
+  "reachFor": [
+   "visualize my database schema",
+   "make an erd from text",
+   "turn a sql dump into a diagram",
+   "embed a schema diagram in docs"
+  ]
+ },
+ "res_927c7e064e12997be30f013c": {
+  "type": [
+   "tool"
+  ],
+  "size": null,
+  "reachFor": [
+   "get a postgres database for a serverless app",
+   "branch a database for preview deployments",
+   "postgres that costs nothing when idle",
+   "restore a database to an earlier time"
+  ]
+ },
+ "res_48154e455e67a52814c75ec7": {
+  "type": [
+   "tool"
+  ],
+  "size": null,
+  "reachFor": [
+   "host a production postgres database",
+   "shard a mysql database",
+   "ship schema changes without downtime",
+   "find slow queries in a hosted database"
+  ]
+ },
+ "res_4a405dea501978e7fb18ca4e": {
+  "type": [
+   "tool",
+   "docs"
+  ],
+  "size": null,
+  "reachFor": [
+   "put localhost on my own domain",
+   "host a service behind a firewall",
+   "close inbound ports on my origin",
+   "route a public hostname to a local port"
+  ]
+ },
+ "res_f75d6938d30eec341f2cb122": {
+  "type": [
+   "tool",
+   "docs"
+  ],
+  "size": null,
+  "reachFor": [
+   "connect to my server over a private network",
+   "self host a vpn",
+   "link two networks securely",
+   "read the wireguard whitepaper"
+  ]
+ },
+ "res_753e9e72418e726c10c094e4": {
+  "type": [
+   "tool"
+  ],
+  "size": null,
+  "reachFor": [
+   "let claude code design screens",
+   "open source alternative to paper design",
+   "review agent designs live",
+   "turn designs into clickable prototypes"
+  ]
+ },
+ "res_48e9c20eb92ade59a66048c4": {
+  "type": [
+   "tool"
+  ],
+  "size": null,
+  "reachFor": [
+   "prove a theorem formally",
+   "formally verify a program",
+   "learn a theorem prover",
+   "check a proof by machine"
+  ]
+ },
+ "res_2b7ba375d8505db143dadfa0": {
+  "type": [
+   "article"
+  ],
+  "size": null,
+  "reachFor": [
+   "protect a service from overload",
+   "decide which requests to drop first",
+   "stop timeouts and retries from causing brownouts",
+   "set queue limits on a server",
+   "load test past the breaking point"
+  ]
+ },
+ "res_71b82c307f88d0587a70ccef": {
+  "type": [
+   "article",
+   "docs"
+  ],
+  "size": null,
+  "reachFor": [
+   "decide what to alert on",
+   "design a service dashboard",
+   "reduce pager noise",
+   "pick latency and error metrics",
+   "learn SRE monitoring basics"
+  ]
+ },
+ "res_da45de5646cbbc5bf057af51": {
+  "type": [
+   "docs"
+  ],
+  "size": null,
+  "reachFor": [
+   "write a better system prompt for Claude",
+   "fix an agent that overdoes or underdoes tasks",
+   "migrate prompts to a newer Claude model",
+   "control response formatting",
+   "prompt for parallel tool calls"
+  ]
+ },
+ "res_f4fcc68e5a24068c72bb5223": {
+  "type": [
+   "blog"
+  ],
+  "size": null,
+  "reachFor": [
+   "read how Mitchell Hashimoto builds large projects",
+   "learn Zig compiler internals",
+   "see how an experienced engineer uses AI agents",
+   "follow Ghostty development"
+  ]
+ },
+ "res_9b604a19f5a99ede613ad118": {
+  "type": [
+   "directory"
+  ],
+  "size": null,
+  "reachFor": [
+   "apply to a startup accelerator",
+   "raise a first check for a startup",
+   "compare accelerator deal terms",
+   "find founder programs with credits"
+  ]
+ },
+ "res_be8676437ce7ba33d3d75325": {
+  "type": [
+   "docs"
+  ],
+  "size": null,
+  "reachFor": [
+   "write clear technical documentation",
+   "write for non native English readers",
+   "find the Simplified Technical English rules",
+   "request the STE100 specification"
+  ]
+ },
  "res_0e9ccfae9bf012e678db1249": {
   "type": [
    "article"
@@ -2529,19 +3004,6 @@ export const enrichment: Readonly<Record<string, Enrichment>> = {
    "capture pagespeed insights for a url",
    "web performance report sharing tool",
    "pagespeed results with preview image"
-  ]
- },
- "res_19f3ec96bd08db82ee9003fb": {
-  "type": [
-   "component-library"
-  ],
-  "size": "medium",
-  "reachFor": [
-   "medium component library with proximity hover",
-   "animated radix and base ui components",
-   "tactile fluid component set for react",
-   "radix based animated components for react apps",
-   "copy fluid ui components into a project"
   ]
  },
  "res_1a0083f537e4b1fe19c433ca": {
@@ -14594,19 +15056,6 @@ export const enrichment: Readonly<Record<string, Enrichment>> = {
    "per user data storage standard",
    "read the remotestorage protocol",
    "storage protocol for unhosted web apps"
-  ]
- },
- "res_9de859bb6d28b74c6bc83180": {
-  "type": [
-   "component-library"
-  ],
-  "size": "medium",
-  "reachFor": [
-   "medium component library for ui feedback states",
-   "headless react hooks for micro interactions",
-   "copy in react async and notification components",
-   "motion dev hooks with replaceable styled components",
-   "poll results component starter for react"
   ]
  },
  "res_9e0041e7df98ca1053a984c8": {

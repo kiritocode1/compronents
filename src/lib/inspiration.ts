@@ -150,6 +150,39 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "React",
     links: [
       {
+        title: "SWR",
+        href: "https://vercel.com/oss/swr",
+        dateAdded: "2026-12-25",
+        kind: "library",
+        stack: ["react", "nextjs", "react-native", "typescript"],
+        useFor: [
+          "react data fetching",
+          "client side caching",
+          "revalidate on focus",
+          "request deduplication",
+          "optimistic ui updates",
+          "paginated data fetching",
+        ],
+        description:
+          "SWR is an MIT licensed React Hooks library for data fetching from Vercel, created by the team behind Next.js. It returns cached data first, then revalidates it, following the stale-while-revalidate strategy. It includes request deduplication, revalidation on focus and reconnect, polling, pagination, local mutation, error retry, Suspense and React Native support.",
+      },
+      {
+        title: "React Email",
+        href: "https://react.email/",
+        dateAdded: "2026-12-25",
+        kind: "library",
+        stack: ["react", "typescript"],
+        useFor: [
+          "build emails in react",
+          "email templates",
+          "copy paste email components",
+          "replace html table emails",
+          "transactional email design",
+        ],
+        description:
+          "React Email is an MIT licensed, open source set of unstyled components for writing emails in React and TypeScript instead of raw HTML tables. It has a pattern library of 60+ copy and paste components across 25 categories, including headers, footers, pricing and ecommerce blocks. The site says it works with providers such as Resend, SendGrid, AWS SES, Postmark and Nodemailer.",
+      },
+      {
         title: "TanStack",
         href: "https://tanstack.com/",
         dateAdded: "2026-07-22",
@@ -467,6 +500,22 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "JavaScript and TypeScript",
     links: [
       {
+        title: "T3 Env",
+        href: "https://env.t3.gg/",
+        dateAdded: "2026-12-25",
+        kind: "library",
+        stack: ["typescript", "nextjs", "nuxt", "vite", "zod", "valibot", "arktype"],
+        useFor: [
+          "validate environment variables",
+          "typesafe env vars",
+          "separate server and client env",
+          "fail build on bad env",
+          "env presets for hosts",
+        ],
+        description:
+          "T3 Env is an MIT licensed, framework agnostic library that validates environment variables against a schema so apps do not build with invalid ones. It works with any Standard Schema validator such as Zod, Valibot or ArkType, supports transforms and defaults, and throws if client code reads a server variable. The docs cover a core package plus Next.js and Nuxt, with presets for hosts including Vercel, Netlify and Railway.",
+      },
+      {
         title: "textglide",
         href: "https://www.ondrejpulc.com/textglide/",
         dateAdded: "2026-12-25",
@@ -719,6 +768,22 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Web platform, CSS and performance",
     links: [
       {
+        title: "Tailwind CSS",
+        href: "https://tailwindcss.com/",
+        dateAdded: "2026-12-25",
+        kind: "library",
+        stack: ["css", "html"],
+        useFor: [
+          "utility first css",
+          "responsive design",
+          "dark mode styling",
+          "container queries",
+          "css theme variables",
+        ],
+        description:
+          "Tailwind CSS is an MIT licensed utility-first CSS framework from Tailwind Labs where you compose classes such as flex and pt-4 directly in markup. It covers responsive breakpoints, container queries, dark mode, theming through CSS variables, P3 colors, cascade layers and 3D transforms. Unused CSS is removed in production, and the site says most projects ship less than 10kB.",
+      },
+      {
         title:
           "How WeTV cut performance debugging time by 87% using Chrome DevTools for agents and Modern Web Guidance",
         href: "https://developer.chrome.com/blog/wetv-agentic-performance-debugging",
@@ -853,6 +918,22 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Frontend architecture and patterns",
     links: [
       {
+        title: "The Calculus of Interfaces",
+        href: "https://calculus-of-interfaces.vercel.app/",
+        dateAdded: "2026-12-25",
+        kind: "demo",
+        stack: ["react"],
+        useFor: [
+          "ui as a math function",
+          "differentiable layout",
+          "prove layout rules across widths",
+          "interval arithmetic for ui",
+          "frontend research reading",
+        ],
+        description:
+          "Research prototype from Vercel Labs by Shu Ding that compiles a React dashboard layout into one math function from props to card positions and sizes. The page shows what that allows, including differentiating the layout, bounding it to prove rules for all screen widths and finding discontinuities. It states that the function is hand written, with no automatic converter yet.",
+      },
+      {
         title: "Effective HTML",
         href: "https://www.effectivehtml.com/",
         dateAdded: "2026-08-03",
@@ -959,6 +1040,39 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Icons",
     links: [
+      {
+        title: "icons0",
+        href: "https://icons0.dev/",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["react", "shadcn", "mcp"],
+        useFor: [
+          "search open source icons",
+          "icon search for ai agents",
+          "icons mcp server",
+          "install icons with shadcn",
+          "filter icons by license",
+        ],
+        description:
+          "icons0 is an icon search engine for people and AI agents that indexes more than 200,000 icons from 150+ open source collections using Iconify data. You can filter by collection, category and license, query it through an MCP server, or install an icon as a React component with the shadcn CLI. The project code is MIT licensed, and each icon collection carries its own license.",
+      },
+      {
+        title: "Hugeicons",
+        href: "https://hugeicons.com/",
+        dateAdded: "2026-12-25",
+        kind: "library",
+        stack: ["react", "figma"],
+        useFor: [
+          "stroke rounded icon set",
+          "duotone solid and bulk icons",
+          "figma icon library",
+          "react icon library",
+          "multiple icon styles",
+          "free svg icons",
+        ],
+        description:
+          "Hugeicons is an SVG icon library for interface design published by Halal Lab LTD. The free tier has 6,000+ Stroke Rounded icons, and Pro has 66,000+ icons across 59 categories in rounded, standard and sharp styles such as stroke, solid, duotone and bulk. It is available for React, as a Figma library and plugin, and as an icon font.",
+      },
       {
         title: "3dicons",
         href: "https://3dicons.co/",
@@ -1551,6 +1665,56 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Component libraries and blocks",
     links: [
+      {
+        title: "interior.dev",
+        href: "https://www.interior.dev/",
+        dateAdded: "2026-08-01",
+        kind: "library",
+        stack: ["react", "shadcn", "motion", "tailwind"],
+        useFor: [
+          "dropdown, modal and drawer",
+          "tag input and otp input",
+          "command palette and context menu",
+          "react component library",
+          "animated ui components",
+          "loading and async states",
+          "shadcn registry install",
+        ],
+        description:
+          "Free, MIT licensed library of 63 animated React components by GitHub user ddoemonn (repo ddoemonn/interior), copied into a project or added with the shadcn CLI, with motion.dev as the only runtime dependency. The ten categories are action feedback, input, async, notification, overlay, navigation, scroll, data, gesture and content, covering Dropdown, Modal, Drawer, Command Palette, Context Menu, Tag Input, OTP Input, Tabs, Pagination, Sortable Table and Swipe Deck, though there is no Select, Combobox or Date Picker. Each file exports a headless useX hook that holds the behavior plus a Tailwind styled component on top, so restyling means swapping classes instead of rewriting logic. The rules it argues for are worth copying: every state reserves its width so Save to Saving does not shift the row, an interrupted spring resumes from where the element is, and under prefers-reduced-motion the information still arrives without the animation.",
+      },
+      {
+        title: "Gantt for React",
+        href: "https://www.shadcn.io/ui/gantt",
+        dateAdded: "2026-12-25",
+        kind: "demo",
+        stack: ["react", "shadcn"],
+        useFor: [
+          "gantt chart component",
+          "roadmap timeline",
+          "drag to reschedule tasks",
+          "sprint planning view",
+          "milestone markers",
+        ],
+        description:
+          "A Gantt timeline component for React from shadcn.io that draws one bar per feature beside a sidebar of names, for roadmaps, sprints and launches. Bars can be dragged or resized to change dates, with daily, monthly and quarterly views, zoom, grouped rows, a today line and milestone markers. It supports keyboard moving and right-to-left layouts, and installing it through the shadcn CLI requires a free account.",
+      },
+      {
+        title: "Video Player 001 (Skiper UI)",
+        href: "https://skiper-ui.com/v1/skiper67",
+        dateAdded: "2026-12-25",
+        kind: "demo",
+        stack: ["react", "shadcn", "framer-motion", "media-chrome"],
+        useFor: [
+          "video player detail ui",
+          "video modal from thumbnail",
+          "cursor following play button",
+          "custom video controls",
+          "shadcn video component",
+        ],
+        description:
+          "Skiper UI component (skiper67) that shows a video thumbnail and opens a modal player, with a play button that follows the cursor and custom media-chrome controls. It installs with the shadcn CLI as @skiper-ui/skiper67 and uses framer-motion and lucide-react. It is free to use in personal and paid projects with attribution, and Skiper UI Pro removes the attribution requirement. The site notes that most of its components recreate existing work.",
+      },
       {
         title: "neat-annotations",
         href: "https://neat-annotations.syabro.com/",
@@ -2759,8 +2923,19 @@ export const inspirationGroups: InspirationGroup[] = [
         title: "Fluid Functionalism",
         href: "https://www.fluidfunctionalism.com",
         dateAdded: "2026-07-14",
+        kind: "library",
+        stack: ["react", "shadcn", "radix", "base-ui", "nextjs"],
+        useFor: [
+          "shadcn starter preset",
+          "animated dropdown and select",
+          "combobox and date picker",
+          "shadcn component library",
+          "radix or base ui components",
+          "proximity hover highlight",
+          "chat input components",
+        ],
         description:
-          "Animated component library with a tactile, fluid feel to its interactions, one of the sources this registry ports components from. Made by @micka_design; its 22 Radix/Base UI components include a proximity-hover state that highlights the nearest item before you click.",
+          "An MIT licensed shadcn/ui registry by Micka Touillaud with 42 documented components, including dropdown, select, combobox, date picker, data table, sidebar and chat input, built around spring motion and a hover highlight that glides between items. Components that use a primitive come in Radix and Base UI versions. You can add single components from the @fluid registry or create a new Next.js app with all of them installed from a starter preset. It is one of the sources this registry ports components from.",
       },
       {
         title: "Trophy UI",
@@ -3607,13 +3782,6 @@ export const inspirationGroups: InspirationGroup[] = [
           "Free library of copy-and-paste Framer resources: components, code overrides, animations and effects you drop into a Framer site rather than a React project. Run by Nandi Muzsik, who started posting Framer tutorials daily in January 2023 and took Best Framer Creator at the 2024 Framer Awards; it is an independent project, not an official Framer product, and the paid course sits separately at app.frameruniversity.com. Browse by Animations, Components, Effects, Interactions or Websites, and by tags including Tutorial, Copy & paste, Scroll animation, Site rebuild, Code override, 3D and Integration. Entries include a shader button, an Apple-style tooltip interaction, a blinds text reveal, a gooey dropdown, an x-ray hover effect, a depth globe and mobile haptics, each with a quick preview; the page loads 20 at a time and shows no total.",
       },
       {
-        title: "interior.dev",
-        href: "https://www.interior.dev/",
-        dateAdded: "2026-08-01",
-        description:
-          "React micro-interactions built for the half-second after a click, distributed as files you copy rather than a package you install. Made by GitHub user ddoemonn (MIT, repo ddoemonn/interior), with motion.dev as the only runtime dependency; each file exports a headless useX hook that holds the behavior with no class names attached, plus a styled component on top of it as a replaceable example, so restyling means swapping classes instead of rewriting logic. The docs group components by what someone is in the middle of rather than by widget type: Action Feedback, Input, Async, Notification, Overlay, Navigation, Scroll, Data, Gesture and Content, with Poll Results suggested as the starting point. The rules it argues for are the part worth stealing: every reachable state reserves its width in advance so a Save to Saving swap does not shift the row, an interrupted spring resumes from where the element actually is instead of restarting, gestures account for being abandoned, and under prefers-reduced-motion the information still arrives without the animation.",
-      },
-      {
         title: "Animating icons",
         href: "https://www.bakai.me/lab/animating-icons",
         dateAdded: "2026-07-31",
@@ -4330,6 +4498,21 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Design inspiration galleries",
     links: [
+      {
+        title: "Kitse",
+        href: "https://www.kitse.in/",
+        dateAdded: "2026-12-25",
+        useFor: [
+          "photo card design",
+          "footer with large wordmark",
+          "search form hero",
+          "card grid design reference",
+          "travel booking ui",
+          "text roll link hover",
+        ],
+        description:
+          "Kitse is a travel booking and trip planning site for holidays, flights, stays, buses and group trips in India and beyond. As a design reference it has a bento grid of rounded destination photo cards, package cards with prices, a tabbed search panel in the hero and a footer that ends in an oversized wordmark.",
+      },
       {
         title: "perfolios",
         href: "https://directoryyy.com/",
@@ -5627,6 +5810,41 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Portfolios and studios",
     links: [
+      {
+        title: "Symbol Studio",
+        href: "https://www.symbolstudio.pl/en/",
+        dateAdded: "2026-12-25",
+        kind: "portfolio",
+        useFor: [
+          "studio website inspiration",
+          "large wordmark hero",
+          "case study presentation",
+          "branding studio reference",
+          "service page structure",
+          "work hover effects",
+        ],
+        style: ["editorial"],
+        description:
+          "Symbol Studio is a strategic branding studio in Gliwice, Poland that turns brand strategy into visual identities, websites and digital products. Its English site walks through seven brand situations, case studies, testimonials, a client list, a seven step process and an FAQ. The studio reports work for over 100 brands.",
+      },
+      {
+        title: "basement.studio",
+        href: "https://basement.studio/",
+        dateAdded: "2026-12-25",
+        kind: "portfolio",
+        useFor: [
+          "studio website reference",
+          "navbar design reference",
+          "footer design reference",
+          "nav link hover color",
+          "large headline typography",
+          "dithered image treatment",
+          "3d hero scene reference",
+        ],
+        style: ["marketing-motion"],
+        description:
+          "Site of basement.studio, a digital studio and branding company in Mar del Plata, Argentina, started in 2020 by Facundo Santana and Jose Rago. It offers websites and features, visual branding, IRL experience design and marketing execution, and lists clients including Vercel, Linear, Cursor and MrBeast. The page opens on a 3D room scene with a thin top nav whose links change color on hover, uses large headlines and dithered graphics, and ends in a footer with page links, a newsletter signup and social links.",
+      },
       {
         title: "wowww",
         href: "https://wowww.art/",
@@ -8848,6 +9066,20 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Animation and motion",
     links: [
       {
+        title: "REPLACED",
+        href: "https://playreplaced.com/",
+        dateAdded: "2026-12-25",
+        useFor: [
+          "2.5d pixel art reference",
+          "pixel art character animation",
+          "game motion reference",
+          "pixel art with cinematic lighting",
+          "retro futuristic art direction",
+        ],
+        description:
+          "Official site of REPLACED, a 2.5D cinematic action platformer by Sad Cat Studios, published by Thunderful and set in an alternate 1980s America. It is a commercial game and a visual reference for hand-crafted pixel art combined with modern lighting, depth of field and fluid character movement. The Steam listing gives a release date of 14 April 2026.",
+      },
+      {
         title: "Paper Animation",
         href: "https://paperanimation.ai/",
         dateAdded: "2026-10-31",
@@ -9265,6 +9497,40 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "WebGL, shaders and creative coding",
     links: [
+      {
+        title: "Building an interactive 3D event badge with React Three Fiber",
+        href: "https://vercel.com/blog/building-an-interactive-3d-event-badge-with-react-three-fiber",
+        dateAdded: "2026-12-25",
+        kind: "essay",
+        stack: ["react", "react-three-fiber", "threejs", "rapier", "blender"],
+        useFor: [
+          "3d lanyard badge",
+          "draggable 3d card",
+          "rope physics in react",
+          "react three fiber tutorial",
+          "render text to texture",
+        ],
+        description:
+          "Vercel blog article by Paul Henschel, dated April 17, 2024, on how the draggable lanyard badge for the Vercel Ship 2024 site was built. It uses React Three Fiber, Drei, react-three-rapier, MeshLine and Blender, covering rope joints, a Catmull-Rom band, drag handling and a personalized name texture. Code snippets and sandbox examples are included.",
+      },
+      {
+        title: "basement laboratory",
+        href: "https://lab.basement.studio/",
+        dateAdded: "2026-12-25",
+        kind: "demo",
+        stack: ["threejs", "react-three-fiber", "react", "nextjs"],
+        useFor: [
+          "threejs experiment examples",
+          "shader demo source code",
+          "react three fiber examples",
+          "image pixelation effect",
+          "transmission material demo",
+          "camera rail demo",
+          "creative coding reference",
+        ],
+        description:
+          "Experiments lab by basement.studio with interactive 3D, shader and creative development demos, numbered up to 77. Source for the experiments is public in the basementstudio/experiments GitHub repo under src/experiments, including files such as 61.image-pixelation.tsx. It uses Three.js, React Three Fiber and Drei. The repo README states it is MIT licensed.",
+      },
       {
         title: "Shaders quickstart",
         href: "https://shaders.com/docs/guide/quickstart",
@@ -10330,6 +10596,22 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Audio, video and media",
     links: [
       {
+        title: "yoinks",
+        href: "https://github.com/pablostanley/yoinks",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["typescript", "nodejs", "ink", "yt-dlp", "ffmpeg"],
+        useFor: [
+          "youtube to mp3",
+          "download social media videos",
+          "download video from terminal",
+          "yt-dlp terminal ui",
+          "ink cli example",
+        ],
+        description:
+          "Terminal app by pablostanley that downloads video or mp3 audio from YouTube, X, Instagram, TikTok and 1,800+ other sites by pasting a URL and picking a format. It runs with npx yoinks on Node 18 or later, uses yt-dlp and ffmpeg, and builds its interface with Ink. MIT licensed.",
+      },
+      {
         title:
           "Ultra-low latency live with WebRTC is now Generally Available in Stream",
         href: "https://developers.cloudflare.com/changelog/post/2026-10-15-stream-live-webrtc-ga/",
@@ -10610,6 +10892,22 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "LLMs and AI engineering",
     links: [
+      {
+        title: "Prompting best practices",
+        href: "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        dateAdded: "2026-12-25",
+        kind: "essay",
+        useFor: [
+          "agentic prompting",
+          "prompt migration",
+          "claude prompt writing",
+          "system prompt design",
+          "output format control",
+          "thinking and reasoning prompts",
+        ],
+        description:
+          "Anthropic's prompt engineering reference for current Claude models. It covers clear instructions, examples, XML tags, roles, long context, output formatting, tool use, thinking, long running agentic work, subagents, vision and frontend design. It links to a separate prompting page for each recent model and has a section on migrating older prompts.",
+      },
       {
         title: "Agents are users, so your software needs evals",
         href: "https://vercel.com/blog/agent-evals",
@@ -11119,6 +11417,23 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "AI tools, agents and search",
     links: [
+      {
+        title: "Doop",
+        href: "https://doop.design/",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["html", "css", "mcp", "docker", "postgres"],
+        useFor: [
+          "design canvas for ai agents",
+          "design html frames through mcp",
+          "multiplayer design with agents",
+          "self hosted design tool",
+          "build clickable prototypes",
+          "import websites into a canvas",
+        ],
+        description:
+          "Doop is a multiplayer design canvas where people and AI agents edit together, and frames are real HTML pages. Agents such as Claude Code, Codex and Cursor connect through its MCP server at https://doop.design/mcp to create frames, stream HTML and take screenshots. It has components, design tokens, prototypes and export to PNG, PDF, HTML and Figma. AGPL-3.0 licensed and self hostable with Docker, with a free hosted plan.",
+      },
       {
         title: "Juice",
         href: "https://tryjuice.ai/",
@@ -12473,6 +12788,73 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Backend engineering",
     links: [
       {
+        title: "Using load shedding to avoid overload",
+        href: "https://builder.aws.com/content/3Eun1EEyX6p2e3VYNyRLSJzLuMV/using-load-shedding-to-avoid-overload",
+        dateAdded: "2026-12-25",
+        kind: "essay",
+        useFor: [
+          "load shedding",
+          "overload protection",
+          "request prioritization",
+          "deadline propagation",
+          "queue management",
+          "overload testing",
+        ],
+        description:
+          "An Amazon Builders' Library article, now hosted on AWS Builder Center, on rejecting excess requests so that accepted ones finish before clients time out. It covers overload testing, goodput, request prioritization, client deadlines, bounded work, queue age and size limits, and protection at load balancer and API gateway layers. The author is listed as David (@dyanacek), a Sr. Principal Engineer at AWS.",
+      },
+      {
+        title: "Payload",
+        href: "https://payloadcms.com/",
+        dateAdded: "2026-12-25",
+        kind: "library",
+        stack: ["nextjs", "react", "typescript"],
+        useFor: [
+          "headless cms in nextjs",
+          "admin panel from config",
+          "custom admin components",
+          "multi-tenant content backend",
+          "headless ecommerce backend",
+          "digital asset management",
+        ],
+        description:
+          "Payload is an open source headless CMS and application framework built on Next.js, where a schema defined in TypeScript produces a typed backend and an admin panel. The admin panel is written in React on the Next.js App Router, and its parts, from field labels to whole views, can be replaced with custom components. Features include access control, authentication, localization, multi-tenancy, live preview and publishing workflows. MIT licensed.",
+      },
+      {
+        title: "Nodemailer",
+        href: "https://nodemailer.com/",
+        dateAdded: "2026-12-25",
+        kind: "library",
+        stack: ["nodejs", "typescript", "deno"],
+        useFor: [
+          "send email from node",
+          "smtp client",
+          "gmail smtp sending",
+          "email attachments",
+          "dkim signing",
+          "oauth2 smtp auth",
+        ],
+        description:
+          "Nodemailer is an email sending library for Node.js with no runtime dependencies, licensed MIT No Attribution and authored by Andris Reinman. It sends through SMTP, Sendmail, Amazon SES, streams or plugin transports, with attachments, inline images, TLS, DKIM signing and OAuth2. Its Gmail guide covers OAuth2 and app passwords and says Gmail is not recommended for production workloads.",
+      },
+      {
+        title: "Resend",
+        href: "https://resend.com/",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["nodejs", "python", "php", "ruby", "go", "java", "rust", "dotnet", "laravel", "nextjs"],
+        useFor: [
+          "receive inbound email",
+          "marketing broadcasts",
+          "email api",
+          "send transactional email",
+          "smtp sending",
+          "email delivery webhooks",
+        ],
+        description:
+          "Resend is an email platform for developers that handles transactional, marketing and inbound email through an API or SMTP. It offers official SDKs for Node.js, Python, PHP, Ruby, Go, Java, Laravel, Rust and .NET, plus domain verification, delivery events, open and click tracking, webhooks and an MCP server. The free plan lists 3,000 transactional emails per month with a 100 per day cap.",
+      },
+      {
         title: "Anti-Decay Programming",
         href: "https://www.johnnunemaker.com/anti-decay-programming/",
         dateAdded: "2026-12-15",
@@ -12820,6 +13202,73 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Databases and storage",
     links: [
+      {
+        title: "PlanetScale",
+        href: "https://planetscale.com/",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["postgres", "mysql", "vitess"],
+        useFor: [
+          "managed postgres hosting",
+          "sharded mysql with vitess",
+          "zero downtime schema changes",
+          "database branching",
+          "query performance insights",
+          "postgres on local nvme",
+        ],
+        description:
+          "PlanetScale is a managed database platform offering Postgres, Vitess for sharded MySQL and Neki for sharded Postgres. Postgres clusters run on AWS, GCP or Azure with connection pooling, backups and point in time recovery, and Vitess adds deploy requests and schema reverts. Metal plans run on local NVMe drives. The page lists Postgres from 5 dollars a month and Metal from 50 dollars a month.",
+      },
+      {
+        title: "Neon",
+        href: "https://neon.com/",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["postgres", "nodejs"],
+        useFor: [
+          "serverless postgres hosting",
+          "database branch per pull request",
+          "scale to zero database",
+          "point in time restore",
+          "managed auth with postgres",
+          "rest api from tables",
+        ],
+        description:
+          "Neon is a serverless Postgres platform from Databricks that separates storage from compute, so compute can autoscale and scale to zero when idle. Branches are copy on write and can give each pull request or test its own copy of the database. The platform also offers managed Better Auth, a Data API, Node.js functions, S3 compatible object storage and an AI gateway. The neondatabase/neon repository is Apache 2.0 licensed.",
+      },
+      {
+        title: "dbdiagram.io",
+        href: "https://dbdiagram.io/",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["dbml", "sql"],
+        useFor: [
+          "draw entity relationship diagrams",
+          "design database schema as code",
+          "import sql dump to diagram",
+          "export schema to sql",
+          "share database diagrams",
+        ],
+        description:
+          "dbdiagram.io is a web tool from Holistics that draws entity relationship diagrams from DBML, a text language for defining database structures. It imports databases or SQL dumps and exports SQL, images and PDF, with team editing, version history, embedding and an AI assistant. It is free to use with paid plans. The DBML language is open source under Apache 2.0.",
+      },
+      {
+        title: "Drizzle Studio",
+        href: "https://orm.drizzle.team/drizzle-studio/overview",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["typescript", "postgres", "mysql", "sqlite", "singlestore", "mssql", "cockroachdb"],
+        useFor: [
+          "browse database tables",
+          "edit rows inline",
+          "run sql queries",
+          "export data to csv or json",
+          "self hosted database browser",
+          "inspect database schema",
+        ],
+        description:
+          "Drizzle Studio is a database browser from the Drizzle team for viewing and editing data, inspecting schemas and running SQL. It runs locally with drizzle-kit studio, self hosted as Drizzle Gateway through Docker or a binary, or as a Chrome extension, and there is a paid embeddable component. It can filter, sort, import and export data as JSON, CSV or SQL. Local Studio is free, but Studio is not open source.",
+      },
       {
         title: "QuickQuery: A Distributed SQL Engine on Serverless Functions",
         href: "https://arxiv.org/pdf/2612.34652",
@@ -13226,6 +13675,54 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Infrastructure, observability and runtimes",
     links: [
       {
+        title: "Monitoring Distributed Systems",
+        href: "https://sre.google/sre-book/monitoring-distributed-systems/",
+        dateAdded: "2026-12-25",
+        kind: "essay",
+        useFor: [
+          "monitoring fundamentals",
+          "four golden signals",
+          "alerting philosophy",
+          "paging rules",
+          "symptom versus cause",
+          "tail latency",
+        ],
+        description:
+          "Chapter 6 of Google's Site Reliability Engineering book, written by Rob Ewaschuk and edited by Betsy Beyer. It explains what to monitor and when to page a person, including the four golden signals of latency, traffic, errors and saturation, white box and black box monitoring, tail latency and measurement resolution. It includes Bigtable and Gmail case studies and is licensed CC BY-NC-ND 4.0.",
+      },
+      {
+        title: "WireGuard",
+        href: "https://www.wireguard.com/",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["linux", "windows", "macos", "bsd", "ios", "android"],
+        useFor: [
+          "set up a vpn",
+          "site to site tunnel",
+          "secure remote server access",
+          "replace openvpn or ipsec",
+          "study vpn protocol design",
+        ],
+        description:
+          "WireGuard is a VPN that tunnels IP packets over UDP and is configured as an ordinary network interface, with peers identified by public keys. Its Cryptokey Routing ties each key to allowed tunnel IPs, and it uses Curve25519, ChaCha20, Poly1305 and BLAKE2 within the Noise protocol framework. It runs on Linux, Windows, macOS, BSD, iOS and Android. It was written by Jason A. Donenfeld, and the kernel components are GPLv2 licensed while other parts use various open source licenses.",
+      },
+      {
+        title: "Cloudflare Tunnel",
+        href: "https://developers.cloudflare.com/tunnel/",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["cloudflare", "http", "ssh", "rdp", "tcp"],
+        useFor: [
+          "ssh access through cloudflare",
+          "connect workers to private services",
+          "expose a local server publicly",
+          "publish apps without open ports",
+          "reach a home server without public ip",
+        ],
+        description:
+          "Cloudflare Tunnel connects infrastructure to Cloudflare without a public IP, using the cloudflared daemon to open outbound only connections. It publishes web apps and APIs on public hostnames and supports protocols including HTTP, HTTPS, TCP, SSH and RDP. It is available on all plans, and the cloudflared client is Apache 2.0 licensed. For private network access Cloudflare now recommends Cloudflare Mesh.",
+      },
+      {
         title: "nunes",
         href: "https://github.com/jnunemaker/nunes",
         dateAdded: "2026-12-15",
@@ -13556,6 +14053,22 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Distributed systems and computer science",
     links: [
+      {
+        title: "Lean",
+        href: "https://lean-lang.org/",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["lean"],
+        useFor: [
+          "write machine checked proofs",
+          "formalize mathematics",
+          "verify software correctness",
+          "functional programming language",
+          "use mathlib theorems",
+        ],
+        description:
+          "Lean is an open source functional programming language and proof assistant in which a small trusted kernel checks proofs. It is used to formalize mathematics, with the Mathlib library of over a million lines, and to verify software, for example AWS verifying its Cedar policy language. The Lean FRO supports its development. Apache 2.0 licensed.",
+      },
       {
         title: "Cryptography Incident Review Group",
         href: "https://cirg.org/",
@@ -14122,6 +14635,22 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Developer tools and utilities",
     links: [
+      {
+        title: "Bruno",
+        href: "https://www.usebruno.com/",
+        dateAdded: "2026-12-25",
+        kind: "tool",
+        stack: ["rest", "graphql", "grpc", "websocket"],
+        useFor: [
+          "api client with git collections",
+          "offline postman alternative",
+          "test graphql and grpc requests",
+          "run api collections in ci",
+          "share api requests in a repo",
+        ],
+        description:
+          "Bruno is an open source API client that stores collections as plain text OpenCollection YAML files in a folder, so they can be versioned and reviewed with Git. It runs as a desktop app and from a CLI that can run collections in CI, and it works offline with no account or cloud sync. It handles REST, GraphQL, gRPC and WebSocket requests. MIT licensed, with paid editions for extra features.",
+      },
       {
         title: "Is my website post-quantum?",
         href: "https://ismywebsitepostquantum.vercel.app/",
@@ -15837,6 +16366,37 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Productivity and business tools",
     links: [
       {
+        title: "a16z speedrun",
+        href: "https://speedrun.a16z.com/",
+        dateAdded: "2026-12-25",
+        useFor: [
+          "startup accelerator",
+          "pre seed funding",
+          "founder residency",
+          "demo day",
+          "startup cloud credits",
+          "san francisco program",
+        ],
+        description:
+          "Andreessen Horowitz's program for very early startups, which invests up to $1M and offers over $10M in partner credits plus help with customers and talent. The standard deal is $500K for 10% on a SAFE and up to another $500K in the next qualifying round. It runs a twelve week in person residency in San Francisco twice a year, ending in a Demo Day.",
+      },
+      {
+        title: "Linear",
+        href: "https://linear.app/",
+        dateAdded: "2026-12-25",
+        useFor: [
+          "dark landing page reference",
+          "issue tracking",
+          "project planning",
+          "product ui in hero",
+          "product site design reference",
+          "coding agent workflows",
+        ],
+        style: ["product-dense", "restrained-motion", "minimal"],
+        description:
+          "Linear is a product for software teams to plan, build and review work, with issues, projects, initiatives, documents, code review and coding agents. It offers integrations with Slack, GitHub, Figma and Sentry, an MCP server, a GraphQL API and a TypeScript SDK. The homepage is also a design reference, with a dark hero, a large left aligned headline and the product interface shown directly below.",
+      },
+      {
         title: "Terminal Industries",
         href: "https://terminal-industries.com/?ref=landing.love",
         dateAdded: "2026-10-04",
@@ -16214,6 +16774,23 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "ASCII art and diagram tools",
     links: [
+      {
+        title: "Mermaid",
+        href: "https://mermaid.js.org/",
+        dateAdded: "2026-12-25",
+        kind: "library",
+        stack: ["javascript", "markdown"],
+        useFor: [
+          "diagrams as code",
+          "flowcharts from text",
+          "sequence diagrams",
+          "er diagrams",
+          "gantt charts from text",
+          "diagrams in markdown",
+        ],
+        description:
+          "Mermaid is an MIT licensed tool that renders diagrams written as plain text into SVG or ASCII, for use in Markdown, apps or the terminal. Diagram types include flowchart, sequence, class, state, entity relationship, Gantt and mindmap, with more than 20 others. The copyright line names Knut Sveidqvist, with many maintainers and contributors.",
+      },
       {
         title: "ascii.rest",
         href: "https://ascii.rest/",
@@ -16704,6 +17281,21 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Docs, slides and content tools",
     links: [
       {
+        title: "ASD-STE100 Simplified Technical English",
+        href: "https://www.asd-ste100.org/",
+        dateAdded: "2026-12-25",
+        useFor: [
+          "simplified technical english",
+          "controlled language standard",
+          "technical documentation",
+          "plain english rules",
+          "maintenance manuals",
+          "approved word dictionary",
+        ],
+        description:
+          "The official site of the group that maintains ASD-STE100, a controlled English standard for technical documentation owned by ASD. The current Issue 9, dated January 2025, has 53 writing rules in 9 sections and a dictionary of about 900 approved words. A free official copy is available through a request form, and all rights are reserved.",
+      },
+      {
         title: "Writer",
         href: "http://writer.computer/",
         dateAdded: "2026-09-18",
@@ -16842,6 +17434,22 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Personal blogs and sites",
     links: [
+      {
+        title: "Mitchell Hashimoto",
+        href: "https://mitchellh.com/",
+        dateAdded: "2026-12-25",
+        useFor: [
+          "zig compiler internals",
+          "large project workflow",
+          "zig programming",
+          "terminal emulator engineering",
+          "ai coding adoption",
+          "open source and nonprofits",
+          "founder writing",
+        ],
+        description:
+          "The personal site and writing archive of Mitchell Hashimoto, co-founder of Superlogical, co-founder of HashiCorp and creator of the Ghostty terminal. The writing covers Ghostty and libghostty development, Zig including a series on compiler internals, building large technical projects, adopting AI tools and startup topics. Posts listed run from 2013 to November 2026.",
+      },
       {
         title: "an odyssey in keys",
         href: "https://melqtx.com/blog/moving-the-letters-around/",
