@@ -467,6 +467,23 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "JavaScript and TypeScript",
     links: [
       {
+        title: "textglide",
+        href: "https://www.ondrejpulc.com/textglide/",
+        dateAdded: "2026-12-25",
+        kind: "library",
+        stack: ["pdfjs", "typescript", "javascript"],
+        useFor: [
+          "pdf.js text selection",
+          "clean pdf text highlight",
+          "copy pdf text as paragraphs",
+          "select text in two-column pdfs",
+          "stop stray formula highlights in pdf.js",
+          "pdf viewer selection outline",
+        ],
+        description:
+          "textglide by Ondřej Pulc is an MIT-licensed, dependency-free add-on that takes over text selection in PDF.js, replacing the browser's overlapping highlight boxes with one outline around text, columns and equations. PDF.js still renders the pages: you run `npm install textglide`, import textglide/styles.css and call `attachTextglide(pdfViewer)`, or use `createPdfSelection` when you render your own page components. It measures every glyph itself, groups letters into lines and reading columns, snaps the cursor to the nearest line in its column while you drag through blank space, and joins printed line breaks and hyphenated words into paragraphs on copy. It is 31 KB min+gzip and was tested with PDF.js 6.5 and 5.7 in Chromium and WebKit, not in Firefox or on real phones, and scanned PDFs need an OCR text layer first.",
+      },
+      {
         title: "Multithreaded JavaScript",
         href: "https://blog.arv.tools/archives/2026/11/02/18.35.20/",
         dateAdded: "2026-12-06",
@@ -1534,6 +1551,23 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Component libraries and blocks",
     links: [
+      {
+        title: "neat-annotations",
+        href: "https://neat-annotations.syabro.com/",
+        dateAdded: "2026-12-25",
+        kind: "library",
+        stack: ["css", "html"],
+        useFor: [
+          "hand-drawn arrow annotations",
+          "handwritten labels pointing at text",
+          "annotate inline text without javascript",
+          "css-only text highlight with a note",
+          "stacked callouts on one element",
+          "annotate a paragraph or block",
+        ],
+        description:
+          "neat-annotations is a pure CSS library by syabro that draws hand-drawn arrows and handwritten labels pointing at inline text, shipped as one MIT-licensed file of about 9 KB with no JavaScript. You add the `ann` class and a `data-note` attribute to an element, pick one of eight compass directions from `ann-n` to `ann-nw`, and optionally a color class such as `ann-red` or the animated `ann-rainbow`, or set `--ann-color`. Leaving out `data-note` gives a plain highlight, `ann-no-mark` keeps the target's own fill, `ann-block` annotates paragraphs and sections, and nesting two annotations points at one target from two sides. It loads from jsDelivr with no npm package, and labels use Shantell Sans when that font is loaded, falling back to cursive.",
+      },
       {
         title: "ramka",
         href: "https://ramka.dev/",
@@ -9214,6 +9248,24 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "WebGL, shaders and creative coding",
     links: [
       {
+        title: "Shaders quickstart",
+        href: "https://shaders.com/docs/guide/quickstart",
+        dateAdded: "2026-12-25",
+        kind: "essay",
+        stack: ["webgpu", "react", "vue", "svelte", "solid", "javascript"],
+        useFor: [
+          "shaders library setup",
+          "first shader component in react",
+          "layered shader canvas",
+          "drive shader props from state",
+          "size a shader canvas with css",
+          "shaders in next.js or nuxt",
+          "clean up gpu memory on unmount",
+        ],
+        description:
+          "Quickstart guide for Shaders, the WebGPU effects library at shaders.com, going from `npm install shaders` to a gradient with a cursor trail controlled by framework state. One package serves React, Vue, Svelte, Solid and plain JavaScript through entry points such as shaders/react and shaders/js, and a `<Shader>` component renders one canvas whose children, here LinearGradient and CursorTrail, draw in order as layers. The page covers sizing that canvas with CSS, props like colorSpace=\"oklch\", updating props from state or with shader.update() without a recompile, and freeing GPU memory on unmount or with shader.destroy(). Shaders needs a GPU in the browser and cannot render on the server, so the guide lists the fix per framework: 'use client' in Next.js, <ClientOnly> in Nuxt, clientOnly in SolidStart and nothing in SvelteKit.",
+      },
+      {
         title: "Lettra",
         href: "https://lettra.dev/docs",
         dateAdded: "2026-12-05",
@@ -12750,6 +12802,25 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Databases and storage",
     links: [
+      {
+        title: "Making 768 servers look like 1",
+        href: "https://planetscale.com/blog/making-768-servers-look-like-1",
+        dateAdded: "2026-12-25",
+        kind: "essay",
+        stack: ["postgres", "mysql", "vitess"],
+        useFor: [
+          "how database sharding works",
+          "sharded postgres architecture",
+          "sharding proxy query routing",
+          "hash based shard routing",
+          "read replicas versus sharding",
+          "load balancer in front of database proxies",
+          "vitess vschema configuration",
+          "when to shard a database",
+        ],
+        description:
+          "Ben Dicken's July 15, 2026 PlanetScale post on how a sharded database presents many servers as one: a petabyte split across 256 shards, each a primary with two replicas holding about 4 TB, makes 768 servers. It walks from a single Postgres server through read replicas, which still leave one write bottleneck, full copies of the data and slow backups, to sharding, where a router pools connections, hashes each row's id to pick a shard, and merges results for queries that span shards. Sharding rules live in JSON, called the VSchema in Vitess and the data topology in Neki, PlanetScale's sharded Postgres, and a network load balancer gives apps one hostname in front of many routers. The post recommends sharding once a database grows past a few terabytes, when backups and write throughput start to suffer.",
+      },
       {
         title: "Distributed, high-performance blob storage on SQLite",
         href: "https://zerodha.tech/blog/high-performance-distributed-blob-storage/",
