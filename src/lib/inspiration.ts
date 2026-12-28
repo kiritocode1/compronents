@@ -150,6 +150,23 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "React",
     links: [
       {
+        title: "glimse",
+        href: "https://glimse.smintfy.com/",
+        dateAdded: "2026-12-28",
+        kind: "library",
+        stack: ["react", "typescript", "xstate"],
+        useFor: [
+          "preview state machine states",
+          "debug hard to reach ui states",
+          "xstate dev overlay",
+          "usereducer state preview",
+          "test error and loading screens",
+          "block events during preview",
+        ],
+        description:
+          "glimse is an MIT licensed React development overlay by Mint (Smintfy) that previews any state of the state machines running in an app, including states you have not visited. It has adapters for useReducer unions and XState v5, supports React 18 and 19, and fills previews from recorded context, written fixtures or live context. Events sent by the UI during a preview are blocked and logged, and production builds remove the panel.",
+      },
+      {
         title: "SWR",
         href: "https://vercel.com/oss/swr",
         dateAdded: "2026-12-25",
@@ -499,6 +516,57 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "JavaScript and TypeScript",
     links: [
+      {
+        title: "Webxtract",
+        href: "https://webxtract.taekim.dev/",
+        dateAdded: "2026-12-28",
+        kind: "library",
+        stack: ["javascript", "typescript"],
+        useFor: [
+          "readability alternative",
+          "extract author and date from html",
+          "article extraction from html",
+          "html to markdown",
+          "web scraping content cleanup",
+          "in browser extraction",
+        ],
+        description:
+          "Webxtract is an MIT licensed JavaScript library by Tae Kim that extracts the title, authors, publication date and body from raw article HTML using small quantized decision trees on the CPU. It returns text, Markdown or HTML, runs in Node 20+ or the browser with no runtime dependencies, and its bundles are under 100 KB gzipped. The site has a live playground and benchmarks against Readability, Defuddle, Trafilatura and Firecrawl HTML.",
+      },
+      {
+        title: "TLA-ts",
+        href: "https://www.tla-ts.com/",
+        dateAdded: "2026-12-28",
+        kind: "tool",
+        stack: ["typescript", "javascript", "nodejs"],
+        useFor: [
+          "formally verify typescript code",
+          "model check state machines",
+          "transpile typescript to tla+",
+          "check existing tla+ specs",
+          "find concurrency bugs",
+          "prove invariants",
+        ],
+        description:
+          "TLA-ts is an MIT licensed tool by Aiden Bai that transpiles TypeScript or JavaScript into TLA+ and model checks it to find violations. It runs with `npx tla file.ts`, also checks TLA+ specs and proofs, and reimplements the TLC checker and TLAPM proof manager in TypeScript. The README publishes benchmarks against TLC and names other checkers that are faster on some models.",
+      },
+      {
+        title: "fast-justify",
+        href: "https://github.com/aidenybai/fast-justify",
+        dateAdded: "2026-12-28",
+        kind: "library",
+        stack: ["typescript", "javascript"],
+        useFor: [
+          "paragraph justification",
+          "knuth plass line breaking",
+          "even word spacing",
+          "hyphenated justified text",
+          "drop cap text layout",
+          "custom line widths",
+        ],
+        description:
+          "fast-justify is an MIT licensed TypeScript library by Aiden Bai that justifies paragraphs on the web. It uses the Knuth and Plass algorithm from TeX to choose all line breaks together and returns word and letter spacing for each line, which you render yourself. It supports hyphenation and a different width per line for drop caps, but not bidirectional text or CJK line breaking.",
+      },
       {
         title: "T3 Env",
         href: "https://env.t3.gg/",
@@ -1665,6 +1733,23 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Component libraries and blocks",
     links: [
+      {
+        title: "UI Stacks",
+        href: "https://uistacks.dev/",
+        dateAdded: "2026-12-28",
+        kind: "library",
+        stack: ["react", "typescript", "tailwind", "motion"],
+        useFor: [
+          "react dashboard and ai app templates",
+          "animated react components for ai apps",
+          "ai chat and agent ui blocks",
+          "shadcn cli install",
+          "components over mcp",
+          "motion animated react components",
+        ],
+        description:
+          "UI Stacks is a library of animated React components, blocks and app templates from Meya Lab, with a focus on AI chat, agent and dashboard screens. The site lists 749 components, 362 blocks and 49 templates, built with TypeScript, Tailwind CSS and Motion. A set of 73 components is free under the MIT license, and the rest is sold as Pro and Team plans that do not allow reselling the code. Components can be copied, installed with the shadcn CLI, pasted into a coding agent as a prompt or added through an MCP server.",
+      },
       {
         title: "interior.dev",
         href: "https://www.interior.dev/",
@@ -4082,6 +4167,22 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Interface design guidelines and craft",
     links: [
       {
+        title: "Invisible Work of Typography",
+        href: "https://anmoldeep.dev/writing/invisible-work-of-typography",
+        dateAdded: "2026-12-28",
+        kind: "essay",
+        useFor: [
+          "typography for reading comfort",
+          "line height and line length",
+          "tracking in body text",
+          "compare website typography settings",
+          "interactive type adjustment",
+          "heading spacing",
+        ],
+        description:
+          "An essay by Anmoldeep Singh, dated November 11, 2026, on how size, weight, tracking, line height, line width and spacing affect reading comfort. It includes a panel where you adjust a deliberately untidy sample and then apply fixes with a Tidy up button. It also compares type settings from Stripe Press, A24, Linear Docs, Vercel Docs, Pentagram, Instrument and The New York Times.",
+      },
+      {
         title: "Typography, Notes by Cuvii",
         href: "https://cuvii.dev/notes/typography/",
         dateAdded: "2026-12-25",
@@ -4498,6 +4599,22 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Design inspiration galleries",
     links: [
+      {
+        title: "storyboard.directory",
+        href: "https://storyboard.directory/",
+        dateAdded: "2026-12-28",
+        kind: "gallery",
+        useFor: [
+          "launch video references",
+          "frame by frame breakdowns",
+          "storyboard a launch film",
+          "motion design inspiration",
+          "opening hook examples",
+          "search shots by content",
+        ],
+        description:
+          "storyboard.directory is a library of product launch videos broken down frame by frame, with transcripts and notes on the hook, type, color and motion. It lists 94 films, filterable by category, audio and pacing, and coding agents can search it over MCP. Browsing has a free tier, while full breakdowns, unlimited shot search and most MCP use need a paid Pro or Studio plan.",
+      },
       {
         title: "Kitse",
         href: "https://www.kitse.in/",
@@ -5810,6 +5927,22 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Portfolios and studios",
     links: [
+      {
+        title: "Javi",
+        href: "https://www.javii.es/",
+        dateAdded: "2026-12-28",
+        kind: "portfolio",
+        useFor: [
+          "design engineer personal site",
+          "dark single column portfolio",
+          "text first portfolio layout",
+          "compact work and product list",
+          "web studio founder portfolio",
+        ],
+        style: ["minimal"],
+        description:
+          "This is the personal site of Javi, a designer and developer who founded wowww, a web design studio in Zaragoza, Spain, and earlier worked as a design engineer at Outpace Studios. The dark, single column page lists that work history and side products including javii.tools, the design canvas dump, the repo to video tool mtioon and the iOS app pupkit.",
+      },
       {
         title: "Symbol Studio",
         href: "https://www.symbolstudio.pl/en/",
@@ -7416,6 +7549,40 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Illustration and visual assets",
     links: [
       {
+        title: "Winkfold",
+        href: "https://winkfold.dev/",
+        dateAdded: "2026-12-28",
+        kind: "library",
+        stack: ["react", "typescript", "web-components", "svg"],
+        useFor: [
+          "generate avatar from name or email",
+          "deterministic avatars from user id",
+          "boring-avatars alternative",
+          "animated svg avatars",
+          "default profile pictures",
+          "avatar groups",
+          "server component avatars",
+        ],
+        description:
+          "Winkfold is an MIT licensed library of animated SVG avatars that returns the same face and color for a given name, email or user ID. It has 195 avatars in ten packs and no runtime dependencies, with entry points for React, React Server Components, Web Components and a URL API. It adds hover, click and cursor tracking reactions, respects reduced motion, and accepts the props used by boring-avatars.",
+      },
+      {
+        title: "CataLab (催化实验室)",
+        href: "https://tools.yhhydesign.com/",
+        dateAdded: "2026-12-28",
+        kind: "tool",
+        useFor: [
+          "transit map generator",
+          "topographic contour text",
+          "photo graphic effect tools",
+          "stitch pattern images",
+          "glitch and scan effects",
+          "pixel stretch effects",
+        ],
+        description:
+          "CataLab is a Chinese language set of 19 browser tools for making graphic effects from photos and text, by Redox Studio (YHHYdesign). The tools include a stitch pattern maker, scan distortion and glitch effects, a transit map generator, topographic contours and word grid warping. Some are free and others are bought individually after signing in, for example the stitch pattern maker at 19.90 yuan.",
+      },
+      {
         title: "Trazo",
         href: "https://trazo.akoder.xyz/",
         dateAdded: "2026-11-28",
@@ -8211,6 +8378,22 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Free typefaces",
     links: [
       {
+        title: "Geist Auto",
+        href: "https://geist-auto.sam.ink/",
+        dateAdded: "2026-12-28",
+        kind: "asset",
+        stack: ["opentype", "css"],
+        useFor: [
+          "autocorrecting font",
+          "opentype feature experiment",
+          "fix typos visually",
+          "contextual alternates demo",
+          "geist font variant",
+        ],
+        description:
+          "Geist Auto is a font based on Geist Regular that uses OpenType substitution rules to draw corrected spelling and some grammar while the underlying text stays as typed. It ships as TTF and WOFF2, with optional blue highlighting of corrected words through stylistic set 12. The rules can miss errors or guess wrong, and the repository advises against using it for code, credentials, addresses or proofreading. Its sources are Geist under the SIL Open Font License, with correction and frequency data from the MIT licensed typos and SymSpell projects.",
+      },
+      {
         title: "Allo",
         href: "https://allo.joshpuckett.me",
         dateAdded: "2026-11-28",
@@ -8689,6 +8872,21 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Branding and logo archives",
     links: [
+      {
+        title: "Logo archive, Harsh Bika",
+        href: "https://harshbika.com/logos",
+        dateAdded: "2026-12-28",
+        kind: "gallery",
+        useFor: [
+          "zoomable logo canvas",
+          "monogram logo examples",
+          "geometric logo marks",
+          "logo design references",
+          "brand mark inspiration",
+        ],
+        description:
+          "This is the logo archive of Harsh Bika, a designer of logos and brand systems, with 69 designs. The marks sit on a zoomable canvas that can be dragged, hovered to focus and switched to a grid view. It is useful as a visual reference for monograms, geometric symbols and wordmarks.",
+      },
       {
         title: "LogoToUse",
         href: "https://logotouse.com/",
@@ -9497,6 +9695,48 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "WebGL, shaders and creative coding",
     links: [
+      {
+        title: "Filament",
+        href: "https://github.com/google/filament",
+        dateAdded: "2026-12-28",
+        kind: "library",
+        stack: [
+          "cpp",
+          "java",
+          "javascript",
+          "webgl",
+          "webgpu",
+          "android",
+          "ios",
+        ],
+        useFor: [
+          "physically based rendering",
+          "real time 3d engine",
+          "android 3d graphics",
+          "gltf model rendering",
+          "pbr theory reference",
+          "custom material shaders",
+        ],
+        description:
+          "Filament is Google's Apache 2.0 licensed real-time physically based rendering engine, written in C++ for Android, iOS, Linux, macOS, Windows and WASM. It offers C++, Java and JavaScript APIs with OpenGL, Metal, Vulkan, WebGPU and WebGL 2.0 backends. Its features include a clustered forward renderer, several shadow techniques, post processing and glTF 2.0 support, and the project publishes documentation on its rendering math and material system.",
+      },
+      {
+        title: "Reciprocal HRC",
+        href: "https://orionreed.github.io/radiance/reciprocal-hrc/",
+        dateAdded: "2026-12-28",
+        kind: "demo",
+        stack: ["webgpu", "typescript"],
+        useFor: [
+          "2d global illumination demo",
+          "radiance cascades variant",
+          "webgpu compute lighting",
+          "compare against path tracing",
+          "draw lights and occluders",
+          "reduce spoke artifacts",
+        ],
+        description:
+          "Reciprocal HRC is an interactive 2D light transport demo from Orion Reed's radiance repository, computed with WebGPU compute shaders. You can draw lights, solids and media or load preset scenes at resolutions up to 2048, and compare the output against path traced and exact references. The page explains its method, in which the downward merge is the transpose of the upward one so light travels symmetrically between two points, and a tent filter reduces spoke artifacts.",
+      },
       {
         title: "Building an interactive 3D event badge with React Three Fiber",
         href: "https://vercel.com/blog/building-an-interactive-3d-event-badge-with-react-three-fiber",
@@ -10893,6 +11133,38 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "LLMs and AI engineering",
     links: [
       {
+        title: "Inkling-2-Mini-Thinkingless",
+        href: "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless",
+        dateAdded: "2026-12-28",
+        kind: "library",
+        stack: ["python"],
+        useFor: [
+          "reduce llm reasoning tokens",
+          "open weight reasoning model",
+          "lora weight editing example",
+          "self host with vllm",
+          "study training free model edits",
+        ],
+        description:
+          "Inkling-2-Mini-Thinkingless is an Apache 2.0 modification of Thinking Machines' Inkling-2-Mini, a 26.4B parameter mixture of experts model, published by Ash-Eriga on Hugging Face. It applies a closed-form rank-1 edit to five layers without training, with the aim of spending fewer tokens on reasoning. The card reports 84.45% against 79.89% combined accuracy over 373 GPQA and LiveCodeBench questions at the xhigh effort setting, with about 22% fewer tokens, and provides the standalone adapters.",
+      },
+      {
+        title: "Decoice",
+        href: "https://decoice.com/",
+        dateAdded: "2026-12-28",
+        kind: "tool",
+        useFor: [
+          "rubric scoring api",
+          "choice probability model",
+          "decision model api",
+          "yes or no probability scoring",
+          "decisions inside agent loops",
+          "low cost classification calls",
+        ],
+        description:
+          "Decoice is a decision model from Toil Labs that takes a situation as JSON with typed questions and returns a choice and a probability for each option. It supports choice, yes or no probability and rubric score questions through an HTTP API, and lists a price of $0.042 per million input tokens with free output. Early access is by invitation through a waitlist, and the benchmark comparisons on the site are the vendor's own.",
+      },
+      {
         title: "Prompting best practices",
         href: "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
         dateAdded: "2026-12-25",
@@ -11417,6 +11689,21 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "AI tools, agents and search",
     links: [
+      {
+        title: "Gestalt",
+        href: "https://gestalt.stream/",
+        dateAdded: "2026-12-28",
+        kind: "tool",
+        useFor: [
+          "generate website designs from a brief",
+          "design generation api",
+          "generate landing pages and posters",
+          "multiple design variations",
+          "ai design model",
+        ],
+        description:
+          "Gestalt is a design model that takes a written brief and captioned reference images and generates websites, landing pages, web apps, mobile apps and posters, each delivered as a ZIP. Its API returns up to eight distinct designs per job, with polling or server-sent events and a selectable thinking level. API use needs a key and prepaid credit, with a hold of $20 per design and charges based on actual usage.",
+      },
       {
         title: "Doop",
         href: "https://doop.design/",
@@ -12093,6 +12380,22 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "AI agent platforms and infrastructure",
     links: [
+      {
+        title: "Radius",
+        href: "https://radius.earendil.com/",
+        dateAdded: "2026-12-28",
+        kind: "tool",
+        useFor: [
+          "llm spend budgets",
+          "unified billing for llm providers",
+          "access pi agent remotely",
+          "share a coding agent session",
+          "route prompts between models",
+          "publish agent made artifacts",
+        ],
+        description:
+          "Radius is a hosted account service from Earendil Inc. for the Pi coding agent. It lets you reach a Pi session running on your own machine from elsewhere and invite others into it, and offers models from several providers with unified billing through OpenRouter. It also has budgets and usage insights, routing rules written in JavaScript, rewrite rules that trim tool output, and an MCP server. Roaming is listed as free during the public alpha.",
+      },
       {
         title: "Pullfrog",
         href: "https://pullfrog.com/",
@@ -12788,6 +13091,23 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Backend engineering",
     links: [
       {
+        title: "Hyper",
+        href: "https://hyperjs.ai/docs/packages",
+        dateAdded: "2026-12-28",
+        kind: "library",
+        stack: ["typescript", "bun"],
+        useFor: [
+          "expose api routes as mcp tools",
+          "openapi from typescript routes",
+          "bun api framework",
+          "copy in backend components",
+          "typescript backend framework",
+          "typed rpc client",
+        ],
+        description:
+          "Hyper is an MIT licensed, Bun-native TypeScript API framework by pontusab, and this page lists its packages. Components are installed with `hyper add` as editable source in your own repository, covering auth, rate limiting, caching, webhooks, billing, logging, OpenAPI, MCP and Effect integration. Routes can be validated with any Standard Schema library and compiled to a standalone binary.",
+      },
+      {
         title: "Using load shedding to avoid overload",
         href: "https://builder.aws.com/content/3Eun1EEyX6p2e3VYNyRLSJzLuMV/using-load-shedding-to-avoid-overload",
         dateAdded: "2026-12-25",
@@ -13202,6 +13522,21 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Databases and storage",
     links: [
+      {
+        title: "Retiring P-256 and moving to post-quantum TLS",
+        href: "https://planetscale.com/blog/retiring-p-256-post-quantum-tls",
+        dateAdded: "2026-12-28",
+        kind: "essay",
+        useFor: [
+          "post quantum tls migration",
+          "retiring p-256 curves",
+          "database tls configuration",
+          "hybrid key exchange explained",
+          "mysql and postgres client compatibility",
+        ],
+        description:
+          "A PlanetScale engineering post by Travis Cole and Nick Van Wiggeren, dated December 10, 2026, on moving away from P-256 after an NSA advisory. It explains that public database endpoints have offered the X25519MLKEM768 hybrid key exchange since September 2026 and lays out the order for retiring P-256 in keys and certificates. It also lists which MySQL, Postgres, OpenSSL and Go versions are affected and what customers need to do.",
+      },
       {
         title: "PlanetScale",
         href: "https://planetscale.com/",
@@ -14635,6 +14970,23 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Developer tools and utilities",
     links: [
+      {
+        title: "Agentic Engineering Language (AEL)",
+        href: "https://ael.sh/",
+        dateAdded: "2026-12-28",
+        kind: "tool",
+        stack: ["rust", "kcl", "typescript"],
+        useFor: [
+          "architecture rules for coding agents",
+          "detect spec drift",
+          "enforce module boundaries",
+          "record design decisions",
+          "pre edit file contracts",
+          "map an existing codebase",
+        ],
+        description:
+          "AEL is an Apache 2.0 licensed tool from 0xff-ai that keeps a repository's intent, architecture, behavior and design decisions in a typed KCL specification under .ael/, bound to source files and symbols. Its check command compares the specification with syntax trees without LLM calls, and its contract command shows an agent the rules that apply to a file before an edit. It installs through a shell script, Homebrew or Docker, includes four agent skills and a local Workbench, and has example specs for SQLite, Redis, Tokio and Preact.",
+      },
       {
         title: "Bruno",
         href: "https://www.usebruno.com/",
@@ -17874,6 +18226,22 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Engineering essays and culture",
     links: [
       {
+        title: "Outcome driven development",
+        href: "https://outcomedrivendevelopment.com/",
+        dateAdded: "2026-12-28",
+        kind: "essay",
+        useFor: [
+          "outcome driven development",
+          "goal driven development with agents",
+          "persistent agent workflows",
+          "measurable engineering targets",
+          "agent guardrails and conflicting goals",
+          "spec driven vs test driven development",
+        ],
+        description:
+          "Outcome driven development is an essay by Boris Tane, founder of Polylane and formerly at Cloudflare, about telling agents what must stay true instead of what to build. It defines an outcome as a measurable target with a place it is measured and no end date, such as checkout p95 latency under 300 ms or a test suite under five minutes. The essay describes a loop of setting an outcome, observing signals, finding the cause and implementing a change, and argues that persistent agents are needed to watch signals continuously. It names guardrails, conflicting outcomes and proving a change helped as open problems, and compares the approach with spec driven and test driven development.",
+      },
+      {
         title: "Rewriting Bun in Rust",
         href: "https://bun.com/blog/bun-in-rust",
         dateAdded: "2026-10-04",
@@ -19139,6 +19507,22 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Agent skills directories",
     links: [
+      {
+        title: "Smintfy Skills",
+        href: "https://www.smintfy.com/skills",
+        dateAdded: "2026-12-28",
+        kind: "skill",
+        stack: ["svg"],
+        useFor: [
+          "draw servers as isometric svg",
+          "isometric svg drawing skill",
+          "technical illustration with agents",
+          "data driven svg diagrams",
+          "animated hardware line drawings",
+        ],
+        description:
+          "Smintfy Skills is an MIT licensed collection of agent skills in the Agent Skills format, currently holding one skill, Isometric technical drawing. The skill draws servers, devices, enclosures and other technical subjects as isometric SVG line drawings, with a projection kernel that computes every point, colours taken from the host project and parts that can follow data and animate between states. The page shows five example drawings, and the skill installs with npx skills add Smintfy/skills.",
+      },
       {
         title: "ibelick skills",
         href: "https://github.com/ibelick/skills",
