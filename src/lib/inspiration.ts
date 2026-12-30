@@ -13523,6 +13523,24 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Databases and storage",
     links: [
       {
+        title: "Introducing TIN: full-text search for Postgres",
+        href: "https://planetscale.com/blog/introducing-tin",
+        dateAdded: "2026-12-30",
+        kind: "essay",
+        stack: ["postgres"],
+        useFor: [
+          "postgres full-text search",
+          "bm25 ranked search in postgres",
+          "full-text search index internals",
+          "bitmap posting lists",
+          "simd vectorized query execution",
+          "paradedb and gin search benchmarks",
+          "mvcc-aware search index design",
+        ],
+        description:
+          "A PlanetScale engineering post by Eric Ridge and Patrick Reynolds, dated September 16, 2026, introducing TIN, a full-text search extension for PlanetScale Postgres and Neki. It supports boolean, phrase, fuzzy, wildcard and regex queries, BM25 top-k ranking and fast COUNT(*), queried with a ==> operator. The post explains the design: postings are stored as Postgres ctids in two-level bitmaps, so AVX2 and AVX-512 registers compute intersections and immutable segments merge without renumbering. On an 85 GB Stack Exchange benchmark, TIN built its index in 8m10s and reported 25 times ParadeDB's throughput on mixed top-10 queries.",
+      },
+      {
         title: "Retiring P-256 and moving to post-quantum TLS",
         href: "https://planetscale.com/blog/retiring-p-256-post-quantum-tls",
         dateAdded: "2026-12-28",
