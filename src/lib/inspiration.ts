@@ -4219,6 +4219,22 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Interface design guidelines and craft",
     links: [
       {
+        title: "How I structure design rules for agents",
+        href: "https://www.kaushikmurali.com/notes/how-i-structure-design-rules-for-agents",
+        dateAdded: "2026-12-30",
+        kind: "essay",
+        useFor: [
+          "write design system rules for coding agents",
+          "component rules files next to each component",
+          "decide between design system, lint rule or written rule",
+          "tooltip usage rules example",
+          "pattern rules for toast, banner and dialog",
+          "motion and copy rules for agents",
+        ],
+        description:
+          "Note by Kaushik Murali, a design engineer and former Senior Product Designer at Groww, dated December 27, 2026, on writing design rules that coding agents follow. He sorts each rule into the strictest place it fits: the design system itself (a button picks its own icon size), a lint rule (flag a search icon next to an input and require SearchBar), or a written markdown rule for judgment calls. A full tooltip.rules.md example shows when to use it, what to use instead and why, and ends with what to do when nothing fits. He recommends writing the first draft by hand before asking a model to find gaps, then splitting rules into short ground rules, a rules file beside each component, pattern rules such as toast versus banner versus dialog, and rules for motion and copy.",
+      },
+      {
         title: "Invisible Work of Typography",
         href: "https://anmoldeep.dev/writing/invisible-work-of-typography",
         dateAdded: "2026-12-28",
@@ -4557,10 +4573,10 @@ export const inspirationGroups: InspirationGroup[] = [
       },
       {
         title: "Make interfaces feel better",
-        href: "https://jakub.kr/skills/make-interfaces-feel-better",
+        href: "https://github.com/jakubkrehel/make-interfaces-feel-better",
         dateAdded: "2026-07-14",
         description:
-          "Claude Code skill that applies craft principles (typography, hover states, shadows, micro-interactions) to polish a UI's details, installable via CLI, with feedback on what it changed. Built by Jakub Krehel, installed via `npx skills add jakubkrehel/make-interfaces-feel-better`; also works in Codex and Cursor Agent, not just Claude Code.",
+          "Jakub Krehel's MIT licensed agent skill focused on the small details that make interfaces feel better: hover and press states, hit areas, animations, concentric border radius, optical alignment, shadows, typography, icons and performance. Install it with npx skills add jakubkrehel/make-interfaces-feel-better; it works in Claude Code, Codex and Cursor Agent. Its old page at jakub.kr now redirects to the Interfaces skills library, where the same author publishes 19 narrower skills.",
       },
       {
         title: "Mockdown",
@@ -14380,20 +14396,21 @@ export const inspirationGroups: InspirationGroup[] = [
     links: [
       {
         title: "Hyper",
-        href: "https://hyperjs.ai/docs/packages",
+        href: "https://hyperjs.ai/",
         dateAdded: "2026-12-28",
         kind: "library",
-        stack: ["typescript", "bun"],
+        stack: ["typescript", "bun", "node", "cloudflare-workers"],
         useFor: [
-          "expose api routes as mcp tools",
-          "openapi from typescript routes",
+          "typescript api framework with components you own",
           "bun api framework",
           "copy in backend components",
-          "typescript backend framework",
+          "expose api routes as mcp tools",
+          "openapi from typescript routes",
           "typed rpc client",
+          "api framework benchmarks against hono and elysia",
         ],
         description:
-          "Hyper is an MIT licensed, Bun-native TypeScript API framework by pontusab, and this page lists its packages. Components are installed with `hyper add` as editable source in your own repository, covering auth, rate limiting, caching, webhooks, billing, logging, OpenAPI, MCP and Effect integration. Routes can be validated with any Standard Schema library and compiled to a standalone binary.",
+          "Hyper is pontusab's MIT licensed TypeScript API framework built on Web Standards, with native drivers for Bun, Node.js and Cloudflare Workers. You scaffold a project with bun create hyper, and hyper add copies any of its 60 packages into src/hyper/ as editable source, including JWT auth, sessions, rate limiting, caching, idempotency, a typed client, OpenAPI, OpenTelemetry, MCP and agent rules. Routes validate with any Standard Schema library such as Valibot, Zod or ArkType, and the homepage benchmark lists 524,374 plain-text requests per second on Bun AOT against 427,621 for Hono and 179,118 for Express on an Apple M4. Docs are available as Markdown, in one llms-full.txt file and through a hosted registry MCP server at hyperjs.ai/mcp.",
       },
       {
         title: "Using load shedding to avoid overload",
@@ -22261,13 +22278,6 @@ export const inspirationGroups: InspirationGroup[] = [
         dateAdded: "2026-07-14",
         description:
           "Claude Code / Cursor / Codex agent skill that generates production-ready SwiftUI micro-interactions from plain-English prompts, encoding spring physics presets, haptic feedback grammar and glass-morphism aesthetics drawn from the author's Animo animation library. Built atop the author's legendary-Animo repo of 84 hand-crafted SwiftUI animation demos, currently at v1.20.0 with 105 GitHub stars.",
-      },
-      {
-        title: "Jakub Krehel skills",
-        href: "https://jakub.kr/skills",
-        dateAdded: "2026-07-19",
-        description:
-          "Jakub Krehel's directory of agent skills for product design and development, including /better-ui, /better-typography and /better-colors. Just three skills so far; better-colors alone works entirely in OKLCH for lightness-matched palettes and gamut-safe contrast fixes.",
       },
     ],
   },
