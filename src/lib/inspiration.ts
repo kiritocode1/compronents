@@ -15748,6 +15748,42 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Distributed systems and computer science",
     links: [
       {
+        title: "Optimizing software in C++",
+        href: "https://agner.org/optimize/optimizing_cpp.pdf#page=94",
+        dateAdded: "2027-01-01",
+        kind: "essay",
+        stack: ["c++", "x86"],
+        useFor: [
+          "c++ performance optimization",
+          "optimizing memory access",
+          "cache contention and critical stride",
+          "simd vectorization in c++",
+          "compiler optimization options",
+          "cpu dispatching for instruction sets",
+          "finding hot spots with a profiler",
+        ],
+        description:
+          "Agner Fog's 182-page manual for advanced programmers who want faster C++ on Windows, Linux and Mac, with advice based on x86 processors from Intel, AMD and VIA. It covers the cost of individual C++ constructs, what compilers can and cannot optimize, multithreading, vector operations, CPU dispatching and testing speed. Chapter 10 on memory access, which starts on page 94, explains cache lines and sets, and how addresses spaced a multiple of the critical stride contend for the same cache lines. It is the first of five manuals, last updated 2026-09-10, and its code examples can be used without restrictions.",
+      },
+      {
+        title: "What's new in CPUs since the 80s?",
+        href: "https://danluu.com/new-cpu-features/",
+        dateAdded: "2027-01-01",
+        kind: "essay",
+        stack: ["x86", "linux"],
+        useFor: [
+          "modern cpu features for programmers",
+          "x86 memory ordering and barriers",
+          "tlb and huge pages",
+          "cost of context switches and syscalls",
+          "numa explained",
+          "branch misprediction cost",
+          "cpu versus gpu architecture",
+        ],
+        description:
+          "Dan Luu's 2015 essay answering David Albert, whose mental model of CPUs was stuck in the 1980s, about what has changed since and what programmers must use deliberately. It covers caches, TLBs, out-of-order execution, memory ordering and locks, NUMA, syscall cost, SIMD, hyper-threading and branches on x86 and Linux, plus a GPU section by Cliff Burdick. A closing section looks ahead to cache partitioning, transactional memory, user-mode I/O and hardware accelerators. Its first-order advice is to keep code predictable and mind memory locality.",
+      },
+      {
         title: "TensorFlow: A system for large-scale machine learning",
         href: "https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi",
         dateAdded: "2026-12-30",
