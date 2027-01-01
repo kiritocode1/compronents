@@ -15748,6 +15748,24 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Distributed systems and computer science",
     links: [
       {
+        title: "A new generation of futexes",
+        href: "https://lwn.net/Articles/1102988/",
+        dateAdded: "2027-01-01",
+        kind: "essay",
+        stack: ["linux"],
+        useFor: [
+          "how linux futexes work",
+          "fast user space mutexes",
+          "priority inversion and priority inheritance",
+          "lock stealing versus fair locks",
+          "proxy execution in the linux scheduler",
+          "spinning before sleeping on a lock",
+          "mutex throughput under contention",
+        ],
+        description:
+          "Jonathan Corbet's LWN.net article (November 16, 2026) on a patch series from Suleiman Souhlal that proposes a third class of Linux futex, called futex PING for priority inheritance next generation. It first explains how a futex avoids system calls with an atomic compare-and-swap, and why fair priority-inheritance futexes can lose throughput. PING futexes let a running thread steal a lock that was just released, then hand the next release directly to the first waiter so that it cannot starve, and they use proxy execution instead of priority inheritance to avoid priority inversion. The work is not merged: scheduler maintainer Peter Zijlstra objected to some of the locking changes and called it premature.",
+      },
+      {
         title: "Optimizing software in C++",
         href: "https://agner.org/optimize/optimizing_cpp.pdf#page=94",
         dateAdded: "2027-01-01",
@@ -21394,6 +21412,36 @@ export const inspirationGroups: InspirationGroup[] = [
   {
     title: "Agent skills directories",
     links: [
+      {
+        title: "Database Deslop",
+        href: "https://dbdeslop.com/",
+        dateAdded: "2027-01-01",
+        kind: "skill",
+        stack: [
+          "postgres",
+          "mysql",
+          "sqlite",
+          "typescript",
+          "prisma",
+          "drizzle",
+          "kysely",
+          "claude-code",
+          "codex",
+          "cursor",
+        ],
+        useFor: [
+          "audit database schema and migrations",
+          "review sql migrations and queries in a pull request",
+          "safe postgres migrations without blocking writes",
+          "design a schema with sql constraints",
+          "find race conditions in transactions",
+          "multi-tenant access and row level security review",
+          "fix n+1 queries in an orm",
+          "database agent skill",
+        ],
+        description:
+          "Database Deslop is an MIT-licensed agent skill by reylosql with 33 rules for SQL schemas, migrations, access and tenancy, transactions and queries on Postgres, MySQL and SQLite. An agent uses it to audit a codebase or review the schema, migrations and queries in a pull request, which is read-only and marks each finding as confirmed or a lead, or to design new tables with accept and reject tests. The site shows rules with SQL or TypeScript examples of what to avoid and what to use, and extension packs cover ORMs such as Prisma, Drizzle, Kysely and TypeORM, drivers, and platforms such as Cloudflare, Vercel and PgBouncer. Install it with npx skills add reylosql/database-deslop, or as a Claude Code plugin.",
+      },
       {
         title: "PlanetScale Claude Plugin",
         href: "https://github.com/planetscale/claude-plugin/",
