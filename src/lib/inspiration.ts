@@ -9367,6 +9367,24 @@ export const inspirationGroups: InspirationGroup[] = [
     title: "Animation and motion",
     links: [
       {
+        title: "Film the interface you ship",
+        href: "https://noechague.com/writing/film-the-interface-you-ship",
+        dateAdded: "2027-01-02",
+        kind: "essay",
+        stack: ["agents", "skills", "playwright", "ffmpeg"],
+        useFor: [
+          "film a real product interface",
+          "product film shot rules",
+          "film a command menu",
+          "depth of field on ui",
+          "one sound per interaction",
+          "keypress versus click feedback",
+          "turn design notes into a skill",
+        ],
+        description:
+          "Article by Noé Chagué on filming a command menu from its running page, and on how the notes from that film became showcase-ui, a free agent skill. It gives the rules with numbers: one user goal, three to eight actions, 12 to 25 seconds, a zoom change under 1.25 times inside a shot, and one point in focus with blur that grows with distance. It also explains why a pressed key takes a tint while a clicked button sinks to 0.96, and why the same kind of action always gets the same sound. The skill captures real states with Playwright, shows a sheet of stills, and waits for approval before it renders; the author lists where the original 32.5 second film breaks those rules.",
+      },
+      {
         title: "REPLACED",
         href: "https://playreplaced.com/",
         dateAdded: "2026-12-25",
